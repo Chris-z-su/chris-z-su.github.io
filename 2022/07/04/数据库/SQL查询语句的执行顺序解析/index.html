@@ -523,7 +523,7 @@
                 
                   
                     <!-- compatible with older versions-->
-                    本文最后更新于：3 年前
+                    本文最后更新于：4 年前
                   
                 
               </p>
@@ -533,9 +533,9 @@
               <h1 id="SQL查询语句的执行顺序解析"><a href="#SQL查询语句的执行顺序解析" class="headerlink" title="SQL查询语句的执行顺序解析"></a>SQL查询语句的执行顺序解析</h1><blockquote>
 <p><a target="_blank" rel="noopener" href="https://www.toutiao.com/article/6729452080848699918/">https://www.toutiao.com/article/6729452080848699918/</a></p>
 </blockquote>
-<p><img src="/../images/bffd7c92c21a427ea20f4936f45b6d69.png" srcset="/img/loading.gif" lazyload alt="SQL查询语句的执行顺序解析"></p>
+<p><img src="/images/bffd7c92c21a427ea20f4936f45b6d69.png" srcset="/img/loading.gif" lazyload alt="SQL查询语句的执行顺序解析"></p>
 <p>结合上图，整理出如下伪SQL查询语句。</p>
-<p><img src="/../images/b6c224ceaef04347a2269a3141d485f3.png" srcset="/img/loading.gif" lazyload alt="SQL查询语句的执行顺序解析"></p>
+<p><img src="/images/b6c224ceaef04347a2269a3141d485f3.png" srcset="/img/loading.gif" lazyload alt="SQL查询语句的执行顺序解析"></p>
 <p>从这个顺序中我们可以发现，所有的查询语句都是从 <strong>FROM</strong> 开始执行的。在实际执行过程中，每个步骤都会为下一个步骤生成一个虚拟表，这个虚拟表将作为下一个执行步骤的输入。 接下来，我们详细的介绍下每个步骤的具体执行过程。</p>
 <hr>
 <h1 id="1-FROM-执行笛卡尔积"><a href="#1-FROM-执行笛卡尔积" class="headerlink" title="1 FROM 执行笛卡尔积"></a><strong>1 FROM</strong> 执行笛卡尔积</h1><p>FROM 才是 SQL 语句执行的第一步，并非 SELECT 。对FROM子句中的前两个表执行笛卡尔积(交叉联接），生成虚拟表VT1，获取不同数据源的数据集。</p>
@@ -591,7 +591,7 @@
 <h1 id="12-LIMIT-x2F-OFFSET-指定返回行"><a href="#12-LIMIT-x2F-OFFSET-指定返回行" class="headerlink" title="12 LIMIT&#x2F;OFFSET 指定返回行"></a><strong>12 LIMIT&#x2F;OFFSET 指定返回行</strong></h1><p>从VC10的开始处选择指定数量行，生成虚拟表 <strong>VT11</strong>，并返回调用者。</p>
 <hr>
 <h1 id="实例"><a href="#实例" class="headerlink" title="实例"></a><strong>实例</strong></h1><p><strong>接下来，我们看一个实例，以下SQL查询语句是否存在问题？</strong></p>
-<p><img src="/../images/488d41b2fda94ba79808735038e95be9.png" srcset="/img/loading.gif" lazyload alt="SQL查询语句的执行顺序解析"></p>
+<p><img src="/images/488d41b2fda94ba79808735038e95be9.png" srcset="/img/loading.gif" lazyload alt="SQL查询语句的执行顺序解析"></p>
 <p>首先，我们先看下如上<strong>SQL</strong>的执行顺序，如下：</p>
 <ol>
 <li>首先执行 FROM 子句, 从<strong>学生成绩表</strong>中组装数据源的数据。</li>
@@ -605,7 +605,7 @@
 </ol>
 <hr>
 <p><strong>思考一下，如果我们将上面语句改成，如下会怎样？</strong></p>
-<p><img src="/../images/ee8f5e59572e48288ef32d097942899b.png" srcset="/img/loading.gif" lazyload alt="SQL查询语句的执行顺序解析"></p>
+<p><img src="/images/ee8f5e59572e48288ef32d097942899b.png" srcset="/img/loading.gif" lazyload alt="SQL查询语句的执行顺序解析"></p>
 <p>我们发现，若将 <strong>avg(数学成绩) &gt; 75</strong> 放到WHERE子句中，此时GROUP BY语句还未执行，因此此时聚合值 <strong>avg(数学成绩)</strong> 还是未知的，因此会报错。</p>
 
               
