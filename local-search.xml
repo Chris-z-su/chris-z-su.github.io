@@ -4,11 +4,11 @@
   
   
   <entry>
-    <title>别让 AI 教你，让它考你</title>
-    <link href="/2026/12/12/xiaohongshu/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/%E5%88%AB%E8%AE%A9AI%E6%95%99%E4%BD%A0%EF%BC%8C%E8%AE%A9%E5%AE%83%E8%80%83%E4%BD%A0/"/>
-    <url>/2026/12/12/xiaohongshu/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/%E5%88%AB%E8%AE%A9AI%E6%95%99%E4%BD%A0%EF%BC%8C%E8%AE%A9%E5%AE%83%E8%80%83%E4%BD%A0/</url>
+    <title>用 AI 接单 2 个月，我只留这一类</title>
+    <link href="/2026/12/13/xiaohongshu/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/%E7%94%A8AI%E6%8E%A5%E5%8D%952%E4%B8%AA%E6%9C%88%EF%BC%8C%E6%88%91%E5%8F%AA%E7%95%99%E8%BF%99%E4%B8%80%E7%B1%BB/"/>
+    <url>/2026/12/13/xiaohongshu/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/%E7%94%A8AI%E6%8E%A5%E5%8D%952%E4%B8%AA%E6%9C%88%EF%BC%8C%E6%88%91%E5%8F%AA%E7%95%99%E8%BF%99%E4%B8%80%E7%B1%BB/</url>
     
-    <content type="html"><![CDATA[<p><img src="/images/xiaohongshu/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/ai-examiner/xhs-ai-examiner-cover.jpg" alt="手机上的 AI 对话"></p><p>上周我跟朋友说「设计模式我懂了」，第二天真题 25 道错 9 道，选项差一个字我就懵😅</p><p>后来才反应过来：看讲解练的是「读」，做题要的是「想起来」。</p><p>我把用法反过来了：不问它，让它问我👇</p><p><strong>1️⃣ 一次只让它出 1 题</strong></p><p>关键在约束：四选项至少两个看着都对、答之前不许透露答案、不许说「你的思路基本正确」这种废话。</p><p><strong>2️⃣ 答完只让它指出「错在哪个词」</strong></p><p>就要一句话定位，连续两题错同一知识点，让它直接说「这个点你没掌握」。</p><p><strong>3️⃣ 反过来讲给它听</strong></p><p>让它扮演刚入行的同事，听完只问一个最容易露馅的问题。我一开口讲策略模式和状态模式的区别，就发现自己其实说不清🤯</p><p><img src="/images/xiaohongshu/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/ai-examiner/xhs-ai-examiner-mistakes.jpg" alt="错题清单与红笔批注"></p><p>📊 每晚 40 分钟跑 19 天，正确率 54%→78%，UML 那块 11 道题从对 3 道变对 9 道。</p><p>⚠️ 三个坑</p><ul><li>它天生爱顺着你，得明写「理由不成立就说不成立」</li><li>不喂真题它只出超简单的概念题，我贴了 3 套题干当风格参照</li><li>它真会讲错，语气还一样自信，结论我都回教材核一遍</li></ul><p>手写画图和笔记还是自己来，让它先写会产生「这是我学的」的错觉。</p><p>今晚试一次：把昨天问它的那个问题，反过来让它问你🙌</p><p>#AI学习 #学习方法 #AI工具 #考证 #备考日常 #效率工具 #费曼学习法 #AI办公</p>]]></content>
+    <content type="html"><![CDATA[<p><img src="/images/xiaohongshu/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/ai-freelance/xhs-freelance-cover.jpg" alt="手机上的接单对话"></p><p>11 月我把一份 80 的简历改到第 7 版，客户说「还是第一版好」。那单时薪 14 块，比便利店还低😅</p><p>9 到 11 月一共接了 23 单，进账 2640。拆完账才发现，AI 没让我多赚，但让我看清该接什么。</p><p><strong>1️⃣ 简历文案：9 单 720 元</strong></p><p>聊 40 分钟改 3 版，时薪 27。AI 出稿很快，可客户一句「感觉不对」就要再聊半小时。返工和沟通占了我六成时间⚠️</p><p><strong>2️⃣ PPT 美化：8 单 960 元</strong></p><p>AI 只出大纲，排版还是手点。好处是客户预期明确，「能去汇报就行」。报价写清含 2 次修改，第 3 次加收 30%。</p><p><strong>3️⃣ 技术小活：6 单 960 元</strong></p><p>Excel 合并、批量改名、Word 批量替换。单价 200-500，时薪 80，还有客户每月固定找我👏</p><p><img src="/images/xiaohongshu/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/ai-freelance/xhs-freelance-income.jpg" alt="手写的接单收支记录"></p><p>💡真正有用的一步：接单前让 AI 把客户的模糊原话整理成「需求确认单」，交付物格式、必须包含、明确排除、还要问的 3 个问题。让客户回「对」，返工从 3 版降到 1.5 版。</p><p>⚠️三个坑</p><ul><li>客户说「读着像 AI 写的」要退款，后来塞了自己的经历才过</li><li>150 的 PPT 被加到 6 小时，现在写死页数上限</li><li>平台写「代写论文」秒下架，改成「文档排版整理」才过审</li></ul><p>11 月底我把简历和排版全砍了，只留 PPT 和技术小活。</p><p>AI 让门槛变低，单价也在降：同款简历 9 月报 120，11 月只敢报 60。但能把交付说清楚的人还是少。</p><p>想试的话，先接一单 200 的技术小活，别从文案入手🙌</p><p>#AI副业 #AI工具 #副业 #接单 #避坑</p>]]></content>
     
     
     <categories>
@@ -24,13 +24,48 @@
       
       <tag>AI工具</tag>
       
-      <tag>AI学习</tag>
+      <tag>AI副业</tag>
       
-      <tag>考证</tag>
+      <tag>副业</tag>
       
-      <tag>学习方法</tag>
+      <tag>接单</tag>
       
-      <tag>备考</tag>
+      <tag>避坑</tag>
+      
+    </tags>
+    
+  </entry>
+  
+  
+  
+  <entry>
+    <title>我靠 AI 接单两个月，赚了 2640 块</title>
+    <link href="/2026/12/13/wechat/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/%E6%88%91%E9%9D%A0AI%E6%8E%A5%E5%8D%95%E4%B8%A4%E4%B8%AA%E6%9C%88%EF%BC%8C%E8%B5%9A%E4%BA%862640%E5%9D%97/"/>
+    <url>/2026/12/13/wechat/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/%E6%88%91%E9%9D%A0AI%E6%8E%A5%E5%8D%95%E4%B8%A4%E4%B8%AA%E6%9C%88%EF%BC%8C%E8%B5%9A%E4%BA%862640%E5%9D%97/</url>
+    
+    <content type="html"><![CDATA[<p>11 月 3 号晚上十一点，我把一份 80 块的简历改到了第七版。</p><p>客户最后一句是：「还是第一版看着舒服。」</p><p>那单我赚了 80，花了 5 小时 40 分，时薪 14 块。楼下便利店夜班都比这个高。</p><p>从 9 月中到 11 月底，我在闲鱼、朋友介绍、小红书私信三个渠道一共接了 23 单，进账 2640 元。开始前我以为 AI 能把效率翻三倍，钱也跟着翻。两个月跑完，效率翻了，钱没有。</p><p><img src="/images/wechat/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/ai-freelance/wechat-freelance-cover.jpg" alt="深夜的接单工作台"></p><h2 id="三类单子的真实账"><a href="#三类单子的真实账" class="headerlink" title="三类单子的真实账"></a>三类单子的真实账</h2><p>我把 23 单按类型拆开算了一遍。</p><p><strong>简历、文案改写：9 单，720 元。</strong> 单价 50 到 120。平均一单聊 40 分钟，改 3 版，总投入 26 小时，时薪 27 块。</p><p><strong>PPT 和汇报美化：8 单，960 元。</strong> 单价 120 到 300。AI 只负责出大纲和每页要点，排版、对齐、配色还是手点。客户预期很实在，「能拿去汇报就行」。总投入 23 小时。</p><p><strong>技术小活：6 单，960 元。</strong> 单价 200 到 500。内容是批量改名、Excel 多表合并、Word 批量替换这类。AI 出的代码我改两下就能交，返工基本一次以内。总投入 12 小时，时薪 80。</p><p>加起来 2640，总投入 61 小时，整体时薪 43 元。技术类的单子数量最少，钱最多，花的时间最少。</p><p><img src="/images/wechat/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/ai-freelance/wechat-freelance-ledger.jpg" alt="手写的收支清单和计算器"></p><h2 id="渠道之间的差别，比单子类型还大"><a href="#渠道之间的差别，比单子类型还大" class="headerlink" title="渠道之间的差别，比单子类型还大"></a>渠道之间的差别，比单子类型还大</h2><p>闲鱼进来 13 单，压价最狠，开场白基本都是「30 能做吗」。朋友介绍的 5 单单价最高，不砍价，也不用解释太多。小红书私信 5 单，问的人多成的少，但成的那两单全是技术活。</p><p>朋友介绍的单子，时薪大约是闲鱼的三倍。所以后来我在闲鱼上只挂技术类，文案类直接撤了。</p><h2 id="为什么-AI-没让我多赚钱"><a href="#为什么-AI-没让我多赚钱" class="headerlink" title="为什么 AI 没让我多赚钱"></a>为什么 AI 没让我多赚钱</h2><p>我一开始的假设很简单：AI 写东西快，那我一天能接三单，钱自然翻倍。</p><p>跑下来发现不对。AI 压掉的是从 0 到 60 分那一段，从空白到一个能看的初稿，确实从三小时变成二十分钟。但客户付钱买的是 60 分到 90 分那一段，还有一段更贵的东西——他不用管。</p><p>简历那单就是典型。AI 二十分钟给我出了三版，结构、措辞、动词都比我手写得好。客户一句「感觉不对」，我又聊了三十分钟才搞明白，「不对」的意思是「太浮夸，像销售」。</p><p>这半小时里 AI 一点忙都帮不上。它读不出「感觉不对」背后是什么，也不承担改到第七版的成本。返工和沟通的时间，两个月里占了我大约六成。</p><p>所以真正变得稀缺的不是「会不会用 AI」，是能不能把客户嘴里那句模糊的话翻译成一份可以确认的清单。</p><h2 id="现在我每次开工前必做的一步"><a href="#现在我每次开工前必做的一步" class="headerlink" title="现在我每次开工前必做的一步"></a>现在我每次开工前必做的一步</h2><p>接单前我会先跑一遍下面这段提示词，把客户的原话丢进去：</p><figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><code class="hljs text">你现在是我的接单助理。下面是客户的原话，可能很模糊、夹杂语音转文字的口误。<br><br>请整理成一份「需求确认单」，只输出四块：<br>1. 交付物：具体到文件格式、页数或字数、命名规则<br>2. 必须包含的内容：从原话提取，没提到的一律不写<br>3. 客户明确排除的内容<br>4. 我需要回问客户的 3 个问题，按重要性排序<br><br>不要替我写方案，不要给排版建议，不要补充我没提到的需求。<br></code></pre></td></tr></table></figure><p>生成出来的东西我基本不改，直接发给客户：「我理解的是这四条，对吗？」</p><p>加这一步之后，简历类的平均修改次数从 3 版降到 1.5 版。这一步不产生任何内容，但它把后面最贵的扯皮提前了。</p><h2 id="报价单上我写死的三条"><a href="#报价单上我写死的三条" class="headerlink" title="报价单上我写死的三条"></a>报价单上我写死的三条</h2><ul><li>含 2 次修改，第 3 次起加收 30%</li><li>先付 50% 定金，交付前发带水印的预览</li><li>页数或字数上限写进价格，超了另算</li></ul><p>这三条跟 AI 没关系，是被坑出来的。有个 150 块的 PPT，客户中途加了 12 页，还要「顺手配几张图」，最后我做了 6 小时，时薪 25。</p><h2 id="三个坑"><a href="#三个坑" class="headerlink" title="三个坑"></a>三个坑</h2><p><strong>AI 味被识破。</strong> 有个客户问「这是不是 AI 写的，读着有点空」，要退款。后来我在正文里塞自己的经历和口语，才没再被提。检测工具准不准其实不重要，客户觉得像就够了，这是信任问题，不是技术问题。</p><p><strong>范围蔓延。</strong> 上面那个 PPT 就是。现在我直接在确认单里写死「12 页以内」，多一页 20 块。</p><p><strong>平台规则。</strong> 闲鱼上写「代写论文」当天被下架，改成「文档排版与格式整理」才过审。哪些词会踩线，只能自己试。</p><h2 id="我砍掉了一半业务"><a href="#我砍掉了一半业务" class="headerlink" title="我砍掉了一半业务"></a>我砍掉了一半业务</h2><p>11 月底我停掉了简历和公众号排版，只留 PPT 和技术小活。</p><p>原因很简单：简历类是卖情绪，客户自己都说不清要什么，改到满意是个无底洞，最后还得陪笑。技术小活是卖结果，跑通就是跑通，微信上三句话能说完。</p><p>而且技术小活的复购最好。一个做电商的客户每月找我整理一次商品表，一次 300。</p><h2 id="一个不太舒服的结论"><a href="#一个不太舒服的结论" class="headerlink" title="一个不太舒服的结论"></a>一个不太舒服的结论</h2><p>AI 把接单的门槛拉低了，所以单价也跟着降。我 9 月接的第一单简历收 120，11 月同类的只敢报 60，因为客户会说「这个 AI 一下就好了」。</p><p>但这对我反而是好事。会用工具的人越来越多，能把交付物说清楚、敢写死边界的人还是少。2640 块这两个月的意义不在钱，在我终于知道该卖什么。</p><p>如果你也想试，建议从一单技术小活开始，200 块，交付物写得越死越好。别从简历和文案入手，那是拿情绪换钱，时薪比你想的低得多。</p>]]></content>
+    
+    
+    <categories>
+      
+      <category>公众号</category>
+      
+      <category>AI工具实操</category>
+      
+    </categories>
+    
+    
+    <tags>
+      
+      <tag>AI工具</tag>
+      
+      <tag>效率</tag>
+      
+      <tag>AI副业</tag>
+      
+      <tag>副业</tag>
+      
+      <tag>接单</tag>
       
     </tags>
     
@@ -66,6 +101,41 @@
       <tag>学习方法</tag>
       
       <tag>效率</tag>
+      
+    </tags>
+    
+  </entry>
+  
+  
+  
+  <entry>
+    <title>别让 AI 教你，让它考你</title>
+    <link href="/2026/12/12/xiaohongshu/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/%E5%88%AB%E8%AE%A9AI%E6%95%99%E4%BD%A0%EF%BC%8C%E8%AE%A9%E5%AE%83%E8%80%83%E4%BD%A0/"/>
+    <url>/2026/12/12/xiaohongshu/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/%E5%88%AB%E8%AE%A9AI%E6%95%99%E4%BD%A0%EF%BC%8C%E8%AE%A9%E5%AE%83%E8%80%83%E4%BD%A0/</url>
+    
+    <content type="html"><![CDATA[<p><img src="/images/xiaohongshu/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/ai-examiner/xhs-ai-examiner-cover.jpg" alt="手机上的 AI 对话"></p><p>上周我跟朋友说「设计模式我懂了」，第二天真题 25 道错 9 道，选项差一个字我就懵😅</p><p>后来才反应过来：看讲解练的是「读」，做题要的是「想起来」。</p><p>我把用法反过来了：不问它，让它问我👇</p><p><strong>1️⃣ 一次只让它出 1 题</strong></p><p>关键在约束：四选项至少两个看着都对、答之前不许透露答案、不许说「你的思路基本正确」这种废话。</p><p><strong>2️⃣ 答完只让它指出「错在哪个词」</strong></p><p>就要一句话定位，连续两题错同一知识点，让它直接说「这个点你没掌握」。</p><p><strong>3️⃣ 反过来讲给它听</strong></p><p>让它扮演刚入行的同事，听完只问一个最容易露馅的问题。我一开口讲策略模式和状态模式的区别，就发现自己其实说不清🤯</p><p><img src="/images/xiaohongshu/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/ai-examiner/xhs-ai-examiner-mistakes.jpg" alt="错题清单与红笔批注"></p><p>📊 每晚 40 分钟跑 19 天，正确率 54%→78%，UML 那块 11 道题从对 3 道变对 9 道。</p><p>⚠️ 三个坑</p><ul><li>它天生爱顺着你，得明写「理由不成立就说不成立」</li><li>不喂真题它只出超简单的概念题，我贴了 3 套题干当风格参照</li><li>它真会讲错，语气还一样自信，结论我都回教材核一遍</li></ul><p>手写画图和笔记还是自己来，让它先写会产生「这是我学的」的错觉。</p><p>今晚试一次：把昨天问它的那个问题，反过来让它问你🙌</p><p>#AI学习 #学习方法 #AI工具 #考证 #备考日常 #效率工具 #费曼学习法 #AI办公</p>]]></content>
+    
+    
+    <categories>
+      
+      <category>小红书</category>
+      
+      <category>AI工具实操</category>
+      
+    </categories>
+    
+    
+    <tags>
+      
+      <tag>AI工具</tag>
+      
+      <tag>AI学习</tag>
+      
+      <tag>考证</tag>
+      
+      <tag>学习方法</tag>
+      
+      <tag>备考</tag>
       
     </tags>
     
@@ -259,11 +329,11 @@
   
   
   <entry>
-    <title>吉他学习</title>
-    <link href="/2025/08/23/%E5%85%B6%E4%BB%96/%E5%90%89%E4%BB%96%E5%AD%A6%E4%B9%A0/"/>
-    <url>/2025/08/23/%E5%85%B6%E4%BB%96/%E5%90%89%E4%BB%96%E5%AD%A6%E4%B9%A0/</url>
+    <title>吉他学习（教程版）</title>
+    <link href="/2025/08/23/%E5%85%B6%E4%BB%96/%E5%90%89%E4%BB%96%E5%AD%A6%E4%B9%A0%EF%BC%88%E6%95%99%E7%A8%8B%E7%89%88%EF%BC%89/"/>
+    <url>/2025/08/23/%E5%85%B6%E4%BB%96/%E5%90%89%E4%BB%96%E5%AD%A6%E4%B9%A0%EF%BC%88%E6%95%99%E7%A8%8B%E7%89%88%EF%BC%89/</url>
     
-    <content type="html"><![CDATA[<h1 id="吉他学习"><a href="#吉他学习" class="headerlink" title="吉他学习"></a>吉他学习</h1><blockquote><p>视频：<a href="https://www.bilibili.com/video/BV1c7411t7dR?spm_id_from=333.788.videopod.episodes&vd_source=329f5638acc48080b0915fa7ab294a88">「保姆级吉他零基础教学」入门吉他只需两周！32集全（吉他弹唱&#x2F;吉他教程&#x2F;吉他自学&#x2F;吉他基础&#x2F;吉他练习&#x2F;吉他演奏）4K_哔哩哔哩_bilibili</a></p><p><a href="https://www.bilibili.com/video/BV1HG411V7wA/?spm_id_from=333.337.search-card.all.click&vd_source=329f5638acc48080b0915fa7ab294a88">【吉他入门教学】超简单！每天15分钟！老板娘带你零基础自学吉他！坚持就是胜利！_哔哩哔哩_bilibili</a></p></blockquote><h2 id="一、手势练习"><a href="#一、手势练习" class="headerlink" title="一、手势练习"></a>一、手势练习</h2><h3 id="1-【第一天】：先练习右手"><a href="#1-【第一天】：先练习右手" class="headerlink" title="(1) 【第一天】：先练习右手"></a>(1) 【第一天】：先练习右手</h3><p>拇指：6、5、4弦</p><p>食指：3弦</p><p>中指：2弦</p><p>无名指：1弦</p><p>小拇指：无</p><p>① 练习1：保持正确姿势，6弦~1弦单独各弹10遍</p><p>1 2 3 4 5 6 7 8 9 10</p><p>② 练习2：连起来练习</p><p>6 3 2 1</p><p>5 3 2 1</p><p>4 3 2 1</p><p>③ 练习3</p><p>6 3 1 2</p><p>5 3 1 2</p><p>4 3 1 2</p><p>④ 练习4</p><p>6 2 3 1</p><p>5 2 3 1</p><p>4 2 3 1</p><h3 id="2-【第二天】：再练习左手"><a href="#2-【第二天】：再练习左手" class="headerlink" title="(2) 【第二天】：再练习左手"></a>(2) 【第二天】：再练习左手</h3>]]></content>
+    <content type="html"><![CDATA[<h1 id="吉他学习（教程版）"><a href="#吉他学习（教程版）" class="headerlink" title="吉他学习（教程版）"></a>吉他学习（教程版）</h1><h2 id="一、吉他基础学习"><a href="#一、吉他基础学习" class="headerlink" title="一、吉他基础学习"></a>一、吉他基础学习</h2><ol><li>对吉他基本认识</li></ol><p>P - 拇指：负责6、5、4弦</p><p>i - 食指：负责3弦</p><p>m - 中指：负责2弦</p><p>a - 无名指：负责1弦</p><p>ch - 小指：无，可以抵在面板做支撑</p><ol start="2"><li>认识六线谱</li></ol><p>琴弦 由 粗 –&gt; 细</p><p>线谱 由 1 –&gt; 6</p><p><img src="/images/%E5%90%89%E4%BB%96%E5%AD%A6%E4%B9%A0%EF%BC%88%E6%95%99%E7%A8%8B%E7%89%88%EF%BC%89/image-20251120195226854.png" alt="image-20251120195226854"></p><p><img src="/images/%E5%90%89%E4%BB%96%E5%AD%A6%E4%B9%A0%EF%BC%88%E6%95%99%E7%A8%8B%E7%89%88%EF%BC%89/image-20251120195702918.png" alt="image-20251120195702918"></p><ol start="3"><li>基本节奏</li></ol><p>四分音符：一拍一个音</p><p><img src="/images/%E5%90%89%E4%BB%96%E5%AD%A6%E4%B9%A0%EF%BC%88%E6%95%99%E7%A8%8B%E7%89%88%EF%BC%89/image-20251124195505212.png" alt="image-20251124195505212"></p><p>八分音符：一拍两个音</p><p><img src="/images/%E5%90%89%E4%BB%96%E5%AD%A6%E4%B9%A0%EF%BC%88%E6%95%99%E7%A8%8B%E7%89%88%EF%BC%89/image-20251124195538667.png" alt="image-20251124195538667"></p><p>练习</p><p>5323</p><p>51323</p><p>四分音符</p><p><img src="/images/%E5%90%89%E4%BB%96%E5%AD%A6%E4%B9%A0%EF%BC%88%E6%95%99%E7%A8%8B%E7%89%88%EF%BC%89/image-20251124195254770.png" alt="image-20251124195254770"></p><p>八分音符</p><p><img src="/images/%E5%90%89%E4%BB%96%E5%AD%A6%E4%B9%A0%EF%BC%88%E6%95%99%E7%A8%8B%E7%89%88%EF%BC%89/image-20251124195032353.png" alt="image-20251124195032353"></p><ol start="4"><li>C大调音阶</li></ol><p><img src="/images/%E5%90%89%E4%BB%96%E5%AD%A6%E4%B9%A0%EF%BC%88%E6%95%99%E7%A8%8B%E7%89%88%EF%BC%89/image-20251124200240080.png" alt="image-20251124200240080"></p><p><img src="/images/%E5%90%89%E4%BB%96%E5%AD%A6%E4%B9%A0%EF%BC%88%E6%95%99%E7%A8%8B%E7%89%88%EF%BC%89/image-20251124201241982.png" alt="image-20251124201241982"></p><ol start="5"><li>《小星星》学习</li></ol><p><img src="/images/%E5%90%89%E4%BB%96%E5%AD%A6%E4%B9%A0%EF%BC%88%E6%95%99%E7%A8%8B%E7%89%88%EF%BC%89/image-20251125201457780.png" alt="image-20251125201457780"></p><p><img src="/images/%E5%90%89%E4%BB%96%E5%AD%A6%E4%B9%A0%EF%BC%88%E6%95%99%E7%A8%8B%E7%89%88%EF%BC%89/image-20251125201710567.png" alt="image-20251125201710567"></p><p><img src="/images/%E5%90%89%E4%BB%96%E5%AD%A6%E4%B9%A0%EF%BC%88%E6%95%99%E7%A8%8B%E7%89%88%EF%BC%89/image-20251125201745145.png" alt="image-20251125201745145"></p>]]></content>
     
     
     <categories>
@@ -286,11 +356,11 @@
   
   
   <entry>
-    <title>吉他学习（教程版）</title>
-    <link href="/2025/08/23/%E5%85%B6%E4%BB%96/%E5%90%89%E4%BB%96%E5%AD%A6%E4%B9%A0%EF%BC%88%E6%95%99%E7%A8%8B%E7%89%88%EF%BC%89/"/>
-    <url>/2025/08/23/%E5%85%B6%E4%BB%96/%E5%90%89%E4%BB%96%E5%AD%A6%E4%B9%A0%EF%BC%88%E6%95%99%E7%A8%8B%E7%89%88%EF%BC%89/</url>
+    <title>吉他学习</title>
+    <link href="/2025/08/23/%E5%85%B6%E4%BB%96/%E5%90%89%E4%BB%96%E5%AD%A6%E4%B9%A0/"/>
+    <url>/2025/08/23/%E5%85%B6%E4%BB%96/%E5%90%89%E4%BB%96%E5%AD%A6%E4%B9%A0/</url>
     
-    <content type="html"><![CDATA[<h1 id="吉他学习（教程版）"><a href="#吉他学习（教程版）" class="headerlink" title="吉他学习（教程版）"></a>吉他学习（教程版）</h1><h2 id="一、吉他基础学习"><a href="#一、吉他基础学习" class="headerlink" title="一、吉他基础学习"></a>一、吉他基础学习</h2><ol><li>对吉他基本认识</li></ol><p>P - 拇指：负责6、5、4弦</p><p>i - 食指：负责3弦</p><p>m - 中指：负责2弦</p><p>a - 无名指：负责1弦</p><p>ch - 小指：无，可以抵在面板做支撑</p><ol start="2"><li>认识六线谱</li></ol><p>琴弦 由 粗 –&gt; 细</p><p>线谱 由 1 –&gt; 6</p><p><img src="/images/%E5%90%89%E4%BB%96%E5%AD%A6%E4%B9%A0%EF%BC%88%E6%95%99%E7%A8%8B%E7%89%88%EF%BC%89/image-20251120195226854.png" alt="image-20251120195226854"></p><p><img src="/images/%E5%90%89%E4%BB%96%E5%AD%A6%E4%B9%A0%EF%BC%88%E6%95%99%E7%A8%8B%E7%89%88%EF%BC%89/image-20251120195702918.png" alt="image-20251120195702918"></p><ol start="3"><li>基本节奏</li></ol><p>四分音符：一拍一个音</p><p><img src="/images/%E5%90%89%E4%BB%96%E5%AD%A6%E4%B9%A0%EF%BC%88%E6%95%99%E7%A8%8B%E7%89%88%EF%BC%89/image-20251124195505212.png" alt="image-20251124195505212"></p><p>八分音符：一拍两个音</p><p><img src="/images/%E5%90%89%E4%BB%96%E5%AD%A6%E4%B9%A0%EF%BC%88%E6%95%99%E7%A8%8B%E7%89%88%EF%BC%89/image-20251124195538667.png" alt="image-20251124195538667"></p><p>练习</p><p>5323</p><p>51323</p><p>四分音符</p><p><img src="/images/%E5%90%89%E4%BB%96%E5%AD%A6%E4%B9%A0%EF%BC%88%E6%95%99%E7%A8%8B%E7%89%88%EF%BC%89/image-20251124195254770.png" alt="image-20251124195254770"></p><p>八分音符</p><p><img src="/images/%E5%90%89%E4%BB%96%E5%AD%A6%E4%B9%A0%EF%BC%88%E6%95%99%E7%A8%8B%E7%89%88%EF%BC%89/image-20251124195032353.png" alt="image-20251124195032353"></p><ol start="4"><li>C大调音阶</li></ol><p><img src="/images/%E5%90%89%E4%BB%96%E5%AD%A6%E4%B9%A0%EF%BC%88%E6%95%99%E7%A8%8B%E7%89%88%EF%BC%89/image-20251124200240080.png" alt="image-20251124200240080"></p><p><img src="/images/%E5%90%89%E4%BB%96%E5%AD%A6%E4%B9%A0%EF%BC%88%E6%95%99%E7%A8%8B%E7%89%88%EF%BC%89/image-20251124201241982.png" alt="image-20251124201241982"></p><ol start="5"><li>《小星星》学习</li></ol><p><img src="/images/%E5%90%89%E4%BB%96%E5%AD%A6%E4%B9%A0%EF%BC%88%E6%95%99%E7%A8%8B%E7%89%88%EF%BC%89/image-20251125201457780.png" alt="image-20251125201457780"></p><p><img src="/images/%E5%90%89%E4%BB%96%E5%AD%A6%E4%B9%A0%EF%BC%88%E6%95%99%E7%A8%8B%E7%89%88%EF%BC%89/image-20251125201710567.png" alt="image-20251125201710567"></p><p><img src="/images/%E5%90%89%E4%BB%96%E5%AD%A6%E4%B9%A0%EF%BC%88%E6%95%99%E7%A8%8B%E7%89%88%EF%BC%89/image-20251125201745145.png" alt="image-20251125201745145"></p>]]></content>
+    <content type="html"><![CDATA[<h1 id="吉他学习"><a href="#吉他学习" class="headerlink" title="吉他学习"></a>吉他学习</h1><blockquote><p>视频：<a href="https://www.bilibili.com/video/BV1c7411t7dR?spm_id_from=333.788.videopod.episodes&vd_source=329f5638acc48080b0915fa7ab294a88">「保姆级吉他零基础教学」入门吉他只需两周！32集全（吉他弹唱&#x2F;吉他教程&#x2F;吉他自学&#x2F;吉他基础&#x2F;吉他练习&#x2F;吉他演奏）4K_哔哩哔哩_bilibili</a></p><p><a href="https://www.bilibili.com/video/BV1HG411V7wA/?spm_id_from=333.337.search-card.all.click&vd_source=329f5638acc48080b0915fa7ab294a88">【吉他入门教学】超简单！每天15分钟！老板娘带你零基础自学吉他！坚持就是胜利！_哔哩哔哩_bilibili</a></p></blockquote><h2 id="一、手势练习"><a href="#一、手势练习" class="headerlink" title="一、手势练习"></a>一、手势练习</h2><h3 id="1-【第一天】：先练习右手"><a href="#1-【第一天】：先练习右手" class="headerlink" title="(1) 【第一天】：先练习右手"></a>(1) 【第一天】：先练习右手</h3><p>拇指：6、5、4弦</p><p>食指：3弦</p><p>中指：2弦</p><p>无名指：1弦</p><p>小拇指：无</p><p>① 练习1：保持正确姿势，6弦~1弦单独各弹10遍</p><p>1 2 3 4 5 6 7 8 9 10</p><p>② 练习2：连起来练习</p><p>6 3 2 1</p><p>5 3 2 1</p><p>4 3 2 1</p><p>③ 练习3</p><p>6 3 1 2</p><p>5 3 1 2</p><p>4 3 1 2</p><p>④ 练习4</p><p>6 2 3 1</p><p>5 2 3 1</p><p>4 2 3 1</p><h3 id="2-【第二天】：再练习左手"><a href="#2-【第二天】：再练习左手" class="headerlink" title="(2) 【第二天】：再练习左手"></a>(2) 【第二天】：再练习左手</h3>]]></content>
     
     
     <categories>
@@ -1383,6 +1453,31 @@
   
   
   <entry>
+    <title>いいアゴ乗ってんね</title>
+    <link href="/2022/06/13/%E5%85%B6%E4%BB%96/%E3%81%84%E3%81%84%E3%82%A2%E3%82%B4%E4%B9%97%E3%81%A3%E3%81%A6%E3%82%93%E3%81%AD/"/>
+    <url>/2022/06/13/%E5%85%B6%E4%BB%96/%E3%81%84%E3%81%84%E3%82%A2%E3%82%B4%E4%B9%97%E3%81%A3%E3%81%A6%E3%82%93%E3%81%AD/</url>
+    
+    <content type="html"><![CDATA[<p>《いいアゴ乗ってんね》</p><p><strong>【歌詞和訳】Count On Me &#x2F; Bruno Mars - カウント オン ミー &#x2F; ブルーノ マーズ</strong></p><p>Count On Me &#x2F; Bruno Mars - カウント オン ミー &#x2F; ブルーノ マーズ の歌詞和訳です。Tik Tokで有名な「いいアゴ乗ってんね」の原曲ですね。Tik Tok では Connie Talbot のカバーバージョンが流れます。強い絆で結ばれた友情を歌った歌です。まさに友達と一緒に笑いながら作る動画にぴったりの曲ですね。</p><p>Oh uh-huh</p><p>If you ever find yourself stuck in the middle of the sea</p><p>もしもきみが海の真ん中で遭難してしまったのなら</p><p>I’ll sail the world to find you</p><p>僕が世界中の海をまわってでもきみを見つけてみせるよ</p><p>If you ever find yourself lost in the dark and you can’t see</p><p>もしもきみが暗闇の中に迷い込んで何も見えなくなってしまったのなら</p><p>I’ll be the light to guide you</p><p>僕がきみを導くための光になってみせるよ</p><p>We find out what we’re made of</p><p>自分たちを形作るものに気付くのはいつだって</p><p>When we are called to help our friends in need</p><p>困っている友達に助けを求められたときなのさ</p><p>You can count on me like 1, 2, 3</p><p>僕を頼っていいんだよ １、２、３って数字を数えれば</p><p>I’ll be there</p><p>ほら、もうすぐそばに僕はいるから</p><p>And I know when I need it</p><p>そして、僕も困ったときには</p><p>I can count on you like 4, 3, 2</p><p>きみに頼るから ４、３、２って数字を数えれば</p><p>You’ll be there</p><p>ほら、もうすぐそばにきみはいるんだ</p><p>‘Cause that’s what friends are supposed to do, oh yeah</p><p>だって、それが友達だからね</p><p>Oh, oh yeah, yeah</p><p>If you’re tossin’ and you’re turnin’</p><p>寝返りを打っても</p><p>And you just can’t fall asleep</p><p>寝付けない夜は</p><p>I’ll sing a song beside you</p><p>きみの隣で僕が歌をうたうよ</p><p>And if you ever forget how much you really mean to me</p><p>二人の関係の大切さを忘れたときは、そのときは</p><p>Every day I will remind you</p><p>いつでも僕が思い出させてあげるよ</p><p>Oh</p><p>We find out what we’re made of</p><p>自分たちを形作るものに気付くのはいつだって</p><p>When we are called to help our friends in need</p><p>困っている友達に助けを求められたときなのさ</p><p>You can count on me like 1, 2, 3</p><p>僕を頼っていいんだよ １、２、３って数字を数えれば</p><p>I’ll be there</p><p>ほら、もうすぐそばに僕はいるから</p><p>And I know when I need it</p><p>そして、僕も困ったときには</p><p>I can count on you like 4, 3, 2</p><p>きみに頼るから ４、３、２って数字を数えれば</p><p>You’ll be there</p><p>ほら、もうすぐそばにきみはいるんだ</p><p>‘Cause that’s what friends are supposed to do, oh yeah</p><p>だって、それが友達だからね</p><p>Oh, oh yeah, yeah</p><p>You’ll always have my shoulder when you cry</p><p>泣きたくなったら、いつでも呼んでよ</p><p>I’ll never let go, never say goodbye</p><p>別れの言葉も必要ないさ</p><p>You know…</p><p>だって、いつでも</p><p>You can count on me like 1, 2, 3</p><p>僕を頼っていいんだよ １、２、３って数字を数えれば</p><p>I’ll be there</p><p>ほら、もうすぐそばに僕はいるから</p><p>And I know when I need it</p><p>そして、僕も困ったときには</p><p>I can count on you like 4, 3, 2</p><p>きみに頼るから ４、３、２って数字を数えれば</p><p>You’ll be there</p><p>ほら、もうすぐそばにきみはいるんだ</p><p>‘Cause that’s what friends are supposed to do, oh yeah</p><p>だって、それが友達だからね</p><p>Oh, oh</p><p>You can count on me ‘cause I can count on you</p><p>困ったときは頼っていいんだよ、僕もきみに頼るから</p>]]></content>
+    
+    
+    <categories>
+      
+      <category>音乐</category>
+      
+    </categories>
+    
+    
+    <tags>
+      
+      <tag>音乐</tag>
+      
+    </tags>
+    
+  </entry>
+  
+  
+  
+  <entry>
     <title>youtube-dl使用介绍</title>
     <link href="/2022/06/13/%E6%8A%80%E6%9C%AF/youtube-dl%E4%BD%BF%E7%94%A8%E4%BB%8B%E7%BB%8D/"/>
     <url>/2022/06/13/%E6%8A%80%E6%9C%AF/youtube-dl%E4%BD%BF%E7%94%A8%E4%BB%8B%E7%BB%8D/</url>
@@ -1402,31 +1497,6 @@
       <tag>技术</tag>
       
       <tag>Windows</tag>
-      
-    </tags>
-    
-  </entry>
-  
-  
-  
-  <entry>
-    <title>いいアゴ乗ってんね</title>
-    <link href="/2022/06/13/%E5%85%B6%E4%BB%96/%E3%81%84%E3%81%84%E3%82%A2%E3%82%B4%E4%B9%97%E3%81%A3%E3%81%A6%E3%82%93%E3%81%AD/"/>
-    <url>/2022/06/13/%E5%85%B6%E4%BB%96/%E3%81%84%E3%81%84%E3%82%A2%E3%82%B4%E4%B9%97%E3%81%A3%E3%81%A6%E3%82%93%E3%81%AD/</url>
-    
-    <content type="html"><![CDATA[<p>《いいアゴ乗ってんね》</p><p><strong>【歌詞和訳】Count On Me &#x2F; Bruno Mars - カウント オン ミー &#x2F; ブルーノ マーズ</strong></p><p>Count On Me &#x2F; Bruno Mars - カウント オン ミー &#x2F; ブルーノ マーズ の歌詞和訳です。Tik Tokで有名な「いいアゴ乗ってんね」の原曲ですね。Tik Tok では Connie Talbot のカバーバージョンが流れます。強い絆で結ばれた友情を歌った歌です。まさに友達と一緒に笑いながら作る動画にぴったりの曲ですね。</p><p>Oh uh-huh</p><p>If you ever find yourself stuck in the middle of the sea</p><p>もしもきみが海の真ん中で遭難してしまったのなら</p><p>I’ll sail the world to find you</p><p>僕が世界中の海をまわってでもきみを見つけてみせるよ</p><p>If you ever find yourself lost in the dark and you can’t see</p><p>もしもきみが暗闇の中に迷い込んで何も見えなくなってしまったのなら</p><p>I’ll be the light to guide you</p><p>僕がきみを導くための光になってみせるよ</p><p>We find out what we’re made of</p><p>自分たちを形作るものに気付くのはいつだって</p><p>When we are called to help our friends in need</p><p>困っている友達に助けを求められたときなのさ</p><p>You can count on me like 1, 2, 3</p><p>僕を頼っていいんだよ １、２、３って数字を数えれば</p><p>I’ll be there</p><p>ほら、もうすぐそばに僕はいるから</p><p>And I know when I need it</p><p>そして、僕も困ったときには</p><p>I can count on you like 4, 3, 2</p><p>きみに頼るから ４、３、２って数字を数えれば</p><p>You’ll be there</p><p>ほら、もうすぐそばにきみはいるんだ</p><p>‘Cause that’s what friends are supposed to do, oh yeah</p><p>だって、それが友達だからね</p><p>Oh, oh yeah, yeah</p><p>If you’re tossin’ and you’re turnin’</p><p>寝返りを打っても</p><p>And you just can’t fall asleep</p><p>寝付けない夜は</p><p>I’ll sing a song beside you</p><p>きみの隣で僕が歌をうたうよ</p><p>And if you ever forget how much you really mean to me</p><p>二人の関係の大切さを忘れたときは、そのときは</p><p>Every day I will remind you</p><p>いつでも僕が思い出させてあげるよ</p><p>Oh</p><p>We find out what we’re made of</p><p>自分たちを形作るものに気付くのはいつだって</p><p>When we are called to help our friends in need</p><p>困っている友達に助けを求められたときなのさ</p><p>You can count on me like 1, 2, 3</p><p>僕を頼っていいんだよ １、２、３って数字を数えれば</p><p>I’ll be there</p><p>ほら、もうすぐそばに僕はいるから</p><p>And I know when I need it</p><p>そして、僕も困ったときには</p><p>I can count on you like 4, 3, 2</p><p>きみに頼るから ４、３、２って数字を数えれば</p><p>You’ll be there</p><p>ほら、もうすぐそばにきみはいるんだ</p><p>‘Cause that’s what friends are supposed to do, oh yeah</p><p>だって、それが友達だからね</p><p>Oh, oh yeah, yeah</p><p>You’ll always have my shoulder when you cry</p><p>泣きたくなったら、いつでも呼んでよ</p><p>I’ll never let go, never say goodbye</p><p>別れの言葉も必要ないさ</p><p>You know…</p><p>だって、いつでも</p><p>You can count on me like 1, 2, 3</p><p>僕を頼っていいんだよ １、２、３って数字を数えれば</p><p>I’ll be there</p><p>ほら、もうすぐそばに僕はいるから</p><p>And I know when I need it</p><p>そして、僕も困ったときには</p><p>I can count on you like 4, 3, 2</p><p>きみに頼るから ４、３、２って数字を数えれば</p><p>You’ll be there</p><p>ほら、もうすぐそばにきみはいるんだ</p><p>‘Cause that’s what friends are supposed to do, oh yeah</p><p>だって、それが友達だからね</p><p>Oh, oh</p><p>You can count on me ‘cause I can count on you</p><p>困ったときは頼っていいんだよ、僕もきみに頼るから</p>]]></content>
-    
-    
-    <categories>
-      
-      <category>音乐</category>
-      
-    </categories>
-    
-    
-    <tags>
-      
-      <tag>音乐</tag>
       
     </tags>
     
@@ -1759,11 +1829,11 @@
   
   
   <entry>
-    <title>山地车档位搭配</title>
-    <link href="/2022/05/05/%E7%94%9F%E6%B4%BB/%E5%B1%B1%E5%9C%B0%E8%BD%A6%E6%A1%A3%E4%BD%8D%E6%90%AD%E9%85%8D/"/>
-    <url>/2022/05/05/%E7%94%9F%E6%B4%BB/%E5%B1%B1%E5%9C%B0%E8%BD%A6%E6%A1%A3%E4%BD%8D%E6%90%AD%E9%85%8D/</url>
+    <title>上海一线医生的囤货指南</title>
+    <link href="/2022/05/05/%E7%94%9F%E6%B4%BB/%E4%B8%8A%E6%B5%B7%E4%B8%80%E7%BA%BF%E5%8C%BB%E7%94%9F%E7%9A%84%E5%9B%A4%E8%B4%A7%E6%8C%87%E5%8D%97/"/>
+    <url>/2022/05/05/%E7%94%9F%E6%B4%BB/%E4%B8%8A%E6%B5%B7%E4%B8%80%E7%BA%BF%E5%8C%BB%E7%94%9F%E7%9A%84%E5%9B%A4%E8%B4%A7%E6%8C%87%E5%8D%97/</url>
     
-    <content type="html"><![CDATA[<blockquote><p><a href="https://www.bilibili.com/video/BV1ZT4y1q7f3">https://www.bilibili.com/video/BV1ZT4y1q7f3</a></p></blockquote><p><img src="/images/image-20220912174221841.png" alt="image-20220912174221841"></p><p><img src="/images/image-20220912174250629.png" alt="image-20220912174250629"></p><p><img src="/images/image-20220912174319177.png" alt="image-20220912174319177"></p><p>王小小: <a href="https://www.kugou.com/singer/767678.html">https://www.kugou.com/singer/767678.html</a></p><blockquote><p>自行车相关知识(转)_骓驰吧_百度贴吧转自: <a href="http://tieba.baidu.com/p/1429645330#0-tieba-1-93069-7eff13ea8df1">http://tieba.baidu.com/p/1429645330#0-tieba-1-93069-7eff13ea8df1</a></p></blockquote><figure class="highlight subunit"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br><span class="line">40</span><br><span class="line">41</span><br><span class="line">42</span><br><span class="line">43</span><br><span class="line">44</span><br></pre></td><td class="code"><pre><code class="hljs subunit">捷安特吧 打开APP<br>21~27速山地车正确变速换挡方法【来自美利达】 凌云ingº 2014<span class="hljs-string">-09</span><span class="hljs-string">-29</span><br><br>问：刚入手一辆山地车，是24速，前3后8，请问下在普通公路什么样档位比较快，还有就是这样的档位时间长会不会对车有影响？骑三十公里的平坦公路什么样的档位适合高速骑行？那比如说我偶尔骑个三十公里用前三后8问题大吗？因为我总感觉2.7不是特别快啊，还有就是停车的档位用什么合适？那请问下长期骑前3后8（平坦公路），对脚有影响吗？<br>答：1.一般情况下，前面的牙盘都用2挡。后面的飞轮用5，6，7(不要用最大档)。也就是说，大多数情况下，都是2-<span class="hljs-string">-5</span>，6，7的组合.这里的‘一般情况’指：起步，一般骑行，最高速度25<span class="hljs-string">-30</span>的骑行。这是有好处的(后面讲)。<br>2.如遇上坡，飞轮减档即可.视坡度大小，变为2-<span class="hljs-string">-4</span>，3，2，1的组合.<br>3.如平坦公路上，要拉高速，则先升后面的飞轮.达到2-<span class="hljs-string">-8</span>的组合。这时速度一般可达30<span class="hljs-string">-35</span>.如要更快的竞技，则再加前面的牙盘，达到3-<span class="hljs-string">-8</span>的最高组合！此时在踏频一定的情况下，速度达到最快，一般35<span class="hljs-string">-40</span>都能达到。此时若要减速，则应先减牙盘，到2-<span class="hljs-string">-8</span>；再减飞轮，到2-<span class="hljs-string">-5</span>，6，7。<br>4.牙盘的1档，除非上山，一般都用不上。<br>注意：<br>提倡2-<span class="hljs-string">-5</span>，6，7的常用组合，是有好处的。<br>一是减轻飞轮的负担，要知道，不正当的操作会影响自行车传动系统的使用寿命，经常使用大输出比的组合，如2-<span class="hljs-string">-8</span>，3-<span class="hljs-string">-8</span>的组合，会使最小的飞轮和最大的牙盘加快磨损。到时候没玩多久就让你换飞轮，你就后悔了。<br>二是减轻起步时的阻力。方便，更快，更轻松的起步。<br>三是保护你的膝盖！长期只用2-<span class="hljs-string">-8</span>，3-<span class="hljs-string">-8</span>的组合，会使膝关节长时间处于紧张、发力状态，我可以保证，这样下去，不用两年，你的膝盖就废了！不可不重视。<br>其实，山地车设计那么多档位的目的，就是让你根据不同的路况和体能选择最合适的档位。山地车本来就不是单纯设计来比赛速度的！如果要比谁骑的快，那就不用山地车了，骑公路车会得到更高的速度。但公路车对坡道，山地的适应性就完全不是一个档次了。你看环法有几个骑山地车的？但越野谁又用公路车呢？所以，不同的车，本来就是设计适用不同的用途。不懂得正确变档，是个费车，费力，费时，不讨好的过程。。很多时候看见一些装骚学生车，等完红灯，仍然用最大的传输比，甚至需要站起来登踏自行车，很酷吗？——只觉得很傻。完全不懂山地车的真谛。那样起步，只会更费车，损伤膝盖，同时起步慢，时间长，降低道路安全性。。<br>真正熟练的山地车选手，会很熟练的根据路况变换档位。道路平坦，速度快起来了就要升档；路况复杂，速度慢，甚至需要停下来重新起步时，就需要提前减档。等完红灯，仍然能很轻松的起步，加速，这才是最正确最安全最省力的做法。。。变档可以很频繁很熟练，熟练的选手甚至每2秒钟就改变一下档位。这就需要你长时间练习了。<br>真正的山地车运动员通常不是去追求一时的速度，而是努力保持自己的踏频，无论何种路况，通过变档，使自己的踏频始终保持在每分钟90次左右最好，以能在不觉得太累和不觉得太轻松的的基础上用某个档位正好实现这个频率就是变速系统的最优使用效果！以这样的最佳状态，最舒服的踏频，才能顺利完成长距离数百公里的骑行。<br>你说，‘感觉2.7不是特别快’，现在你就应该明白，2-<span class="hljs-string">-7</span>本来就不是最快的输出组合，因为这个档位就是设计用于普通道路/中等速度骑行的。也是最省力，磨损最小的档位。如果你要追求速度，请在合适的道路情况下，在体力和速度都拉到30<span class="hljs-string">-35</span>的时候，使用3-<span class="hljs-string">-8</span>的档位(持续时间不要太长，可慢慢练习加长)。<br>收藏<br><br><br>恩 就是这样 一般2<span class="hljs-string">-6</span>为基准 但是最好不要1<span class="hljs-string">-123</span> 3<span class="hljs-string">-89</span> 这样对变速器磨损高 多以飚速3<span class="hljs-string">-56</span>为宜 最好别经常3<span class="hljs-string">-8</span><br><br><br>APP内关注吧<br>21速山地车 骑行档位 配置推荐表<br>起步2*5 巡航3*5 坦途3*6 超车3*7 缓坡2*4 陡坡2*3 攀岩1*3 【个人经验哦，大家可以试试】<br>点赞0评论10<br>山地车吧<br>关注 76W<br>贴子 51.8W<br><br><br>APP内关注吧<br>山地车变速器使用技巧及注意事项27速<br>山地车变速器使用技巧及注意事项27速 27速车指牙盘为3个盘,飞轮齿轮有9个不同速度的变速器.一般认为3*9=27所以简称27速变速器。正确的使用方法是：如<br>点赞0评论10<br>骑行吧<br>关注 163.4W<br>贴子 40W<br><br>APP内关注吧<br>山地车变速器的档位搭配<br>以27速山地车来说。 牙盘3裆只能适用于飞轮的7、8、9档 牙盘2适用于飞轮2、3、4、5、6、7档 牙盘1适用于飞轮1、2、3、4、5档 如24速的话：牙盘3适用7<br><br></code></pre></td></tr></table></figure>]]></content>
+    <content type="html"><![CDATA[<p>隔离在家的日子，需要的物资大致分为四大块，依次是：</p><ol><li><p>日常生活基础设施</p></li><li><p>食品基础构件（活下去）</p></li><li><p>多样食物储备（吃得好）</p></li><li><p>满足精神需求（宅家不痛苦）</p></li></ol><h1 id="生活基础设施"><a href="#生活基础设施" class="headerlink" title="生活基础设施"></a>生活基础设施</h1><p>保质期较长的生活用品，根据各家庭消耗速度储存</p><h3 id="生活必须"><a href="#生活必须" class="headerlink" title="生活必须"></a>生活必须</h3><p>燃气费&#x2F;电费&#x2F;水费&#x2F;网费务必交足</p><p>饮用水或过滤芯</p><h3 id="消毒用品"><a href="#消毒用品" class="headerlink" title="消毒用品"></a>消毒用品</h3><pre><code class="hljs">口罩一次性手套消毒液（84和酒精都要）</code></pre><h3 id="卫生用品"><a href="#卫生用品" class="headerlink" title="卫生用品"></a>卫生用品</h3><pre><code class="hljs">厕纸尿布卫生巾</code></pre><h3 id="其他"><a href="#其他" class="headerlink" title="其他"></a>其他</h3><pre><code class="hljs">牙膏洗洁精肥皂香皂煤气灶电池空气净化器替芯替换灯泡干电池罐头刀</code></pre><h3 id="特殊人群需求"><a href="#特殊人群需求" class="headerlink" title="特殊人群需求"></a>特殊人群需求</h3><p>长期用药人群提前囤积药物，并额外准备因精神压力带来的其他症状药物</p><pre><code class="hljs">女性：卫生用品、止痛药孕妇：叶酸老人：钙片、尿布新生儿：奶粉、辅食、尿片宠物：粮食、猫砂/狗尿垫、常用药</code></pre><h1 id="食品基础构件"><a href="#食品基础构件" class="headerlink" title="食品基础构件"></a>食品基础构件</h1><h3 id="主食"><a href="#主食" class="headerlink" title="主食"></a>主食</h3><p>根据饮食习惯选择</p><pre><code class="hljs">大米面粉干米粉</code></pre><h3 id="干粮-x2F-常温长期储存物"><a href="#干粮-x2F-常温长期储存物" class="headerlink" title="干粮&#x2F;常温长期储存物"></a>干粮&#x2F;常温长期储存物</h3><pre><code class="hljs">粉丝挂面袋装方便面肉罐头 （罐头保质期都在2年以上）菜罐头番茄罐头速食品卤蛋卤肉…</code></pre><h3 id="调料"><a href="#调料" class="headerlink" title="调料"></a>调料</h3><p>越丰富越好，丰富的口味会增加饮食幸福感</p><pre><code class="hljs">盐糖味精生抽老抽陈醋米醋葱姜蒜干辣椒香料五香粉八角桂皮丁香胡椒芥末罗勒干罗勒酱照烧汁咖喱块辣椒油</code></pre><h1 id="多样食物储备"><a href="#多样食物储备" class="headerlink" title="多样食物储备"></a>多样食物储备</h1><h3 id="冰箱保鲜层"><a href="#冰箱保鲜层" class="headerlink" title="冰箱保鲜层"></a>冰箱保鲜层</h3><pre><code class="hljs">鸡蛋酸奶奶酪</code></pre><p>耐放水果（水果建议储存3-5天量，主要消解最初的紧张 ）</p><pre><code class="hljs">苹果橙子梨子</code></pre><p>蔬菜-建议储备3-5天量（每人每天按300g算）</p><p>新鲜叶菜，根据采购情况补充</p><pre><code class="hljs">耐放叶菜白菜卷心菜菌菇类</code></pre><p>根茎类的耐放蔬菜</p><pre><code class="hljs">萝卜茄子土豆红薯</code></pre><h3 id="冰箱冷冻层存放"><a href="#冰箱冷冻层存放" class="headerlink" title="冰箱冷冻层存放"></a>冰箱冷冻层存放</h3><p>冷冻层空间非常珍贵，根据日常饮食习惯选择，切割后存放更整齐</p><p>冻肉</p><ul><li><ul><li>猪肉-五花肉、排骨、猪蹄…</li><li>牛肉-小包装牛排、冷冻肉片…</li><li>禽肉-鸡鸭腿、鸡排、鸡翅根…</li></ul></li><li><p>冻蔬菜</p></li><li><ul><li>推荐大包装冷冻杂蔬（玉米、胡萝卜、青豆）</li></ul></li><li><p>速冻食品-由于非常占空间，酌情购买</p></li><li><ul><li>速冻水饺</li><li>速冻披萨</li><li>半成品速食品-炸鸡&#x2F;炸薯条…</li></ul></li><li><p>冷冻零食-带包装与肉类分开存储</p></li><li><ul><li>冻蛋糕&#x2F;冰淇淋&#x2F;冰棍&#x2F;奶酪</li></ul></li></ul><h3 id="其他配料-x2F-副食品储备"><a href="#其他配料-x2F-副食品储备" class="headerlink" title="其他配料&#x2F;副食品储备"></a>其他配料&#x2F;副食品储备</h3><p>尽量选择常温环境下可储存的食品</p><pre><code class="hljs">脱水蔬菜干银耳木耳萝卜干笋干……</code></pre><p>牛奶（常温奶）</p><p>豆制品</p><pre><code class="hljs">豆皮豆干豆腐泡</code></pre><p>小菜&#x2F;咸菜</p><pre><code class="hljs">酸豆角酸黄瓜腐乳榨菜……</code></pre><p>零食饮料</p><pre><code class="hljs">饼干能量棒巧克力牛肉棒可乐茶叶咖啡矿泉水</code></pre><h3 id="膳食补充剂"><a href="#膳食补充剂" class="headerlink" title="膳食补充剂"></a>膳食补充剂</h3><p>老人需要维生素D强化配方，孩子补充量酌情减少</p><pre><code class="hljs">钙片膳食纤维片复合维生素片</code></pre><h1 id="精神需求"><a href="#精神需求" class="headerlink" title="精神需求"></a>精神需求</h1><p>失去自由地看电影打游戏很容易腻，多样性高不容易无聊。建议更多地收拾整理，一来清点物资，二来腾出&#x2F;划分更多空间，关在一起不容易起摩擦。</p><p>一些改善睡眠的装备或补充剂</p><p>阅读的环境与材料</p><p>在家运动的设备及保护用具</p><pre><code class="hljs">瑜伽垫跳绳护膝……</code></pre><p>多种多样的探索与娱乐手段</p><pre><code class="hljs">玩具游戏</code></pre><p>小范围种植</p>]]></content>
     
     
     <categories>
@@ -1784,11 +1854,11 @@
   
   
   <entry>
-    <title>上海一线医生的囤货指南</title>
-    <link href="/2022/05/05/%E7%94%9F%E6%B4%BB/%E4%B8%8A%E6%B5%B7%E4%B8%80%E7%BA%BF%E5%8C%BB%E7%94%9F%E7%9A%84%E5%9B%A4%E8%B4%A7%E6%8C%87%E5%8D%97/"/>
-    <url>/2022/05/05/%E7%94%9F%E6%B4%BB/%E4%B8%8A%E6%B5%B7%E4%B8%80%E7%BA%BF%E5%8C%BB%E7%94%9F%E7%9A%84%E5%9B%A4%E8%B4%A7%E6%8C%87%E5%8D%97/</url>
+    <title>山地车档位搭配</title>
+    <link href="/2022/05/05/%E7%94%9F%E6%B4%BB/%E5%B1%B1%E5%9C%B0%E8%BD%A6%E6%A1%A3%E4%BD%8D%E6%90%AD%E9%85%8D/"/>
+    <url>/2022/05/05/%E7%94%9F%E6%B4%BB/%E5%B1%B1%E5%9C%B0%E8%BD%A6%E6%A1%A3%E4%BD%8D%E6%90%AD%E9%85%8D/</url>
     
-    <content type="html"><![CDATA[<p>隔离在家的日子，需要的物资大致分为四大块，依次是：</p><ol><li><p>日常生活基础设施</p></li><li><p>食品基础构件（活下去）</p></li><li><p>多样食物储备（吃得好）</p></li><li><p>满足精神需求（宅家不痛苦）</p></li></ol><h1 id="生活基础设施"><a href="#生活基础设施" class="headerlink" title="生活基础设施"></a>生活基础设施</h1><p>保质期较长的生活用品，根据各家庭消耗速度储存</p><h3 id="生活必须"><a href="#生活必须" class="headerlink" title="生活必须"></a>生活必须</h3><p>燃气费&#x2F;电费&#x2F;水费&#x2F;网费务必交足</p><p>饮用水或过滤芯</p><h3 id="消毒用品"><a href="#消毒用品" class="headerlink" title="消毒用品"></a>消毒用品</h3><pre><code class="hljs">口罩一次性手套消毒液（84和酒精都要）</code></pre><h3 id="卫生用品"><a href="#卫生用品" class="headerlink" title="卫生用品"></a>卫生用品</h3><pre><code class="hljs">厕纸尿布卫生巾</code></pre><h3 id="其他"><a href="#其他" class="headerlink" title="其他"></a>其他</h3><pre><code class="hljs">牙膏洗洁精肥皂香皂煤气灶电池空气净化器替芯替换灯泡干电池罐头刀</code></pre><h3 id="特殊人群需求"><a href="#特殊人群需求" class="headerlink" title="特殊人群需求"></a>特殊人群需求</h3><p>长期用药人群提前囤积药物，并额外准备因精神压力带来的其他症状药物</p><pre><code class="hljs">女性：卫生用品、止痛药孕妇：叶酸老人：钙片、尿布新生儿：奶粉、辅食、尿片宠物：粮食、猫砂/狗尿垫、常用药</code></pre><h1 id="食品基础构件"><a href="#食品基础构件" class="headerlink" title="食品基础构件"></a>食品基础构件</h1><h3 id="主食"><a href="#主食" class="headerlink" title="主食"></a>主食</h3><p>根据饮食习惯选择</p><pre><code class="hljs">大米面粉干米粉</code></pre><h3 id="干粮-x2F-常温长期储存物"><a href="#干粮-x2F-常温长期储存物" class="headerlink" title="干粮&#x2F;常温长期储存物"></a>干粮&#x2F;常温长期储存物</h3><pre><code class="hljs">粉丝挂面袋装方便面肉罐头 （罐头保质期都在2年以上）菜罐头番茄罐头速食品卤蛋卤肉…</code></pre><h3 id="调料"><a href="#调料" class="headerlink" title="调料"></a>调料</h3><p>越丰富越好，丰富的口味会增加饮食幸福感</p><pre><code class="hljs">盐糖味精生抽老抽陈醋米醋葱姜蒜干辣椒香料五香粉八角桂皮丁香胡椒芥末罗勒干罗勒酱照烧汁咖喱块辣椒油</code></pre><h1 id="多样食物储备"><a href="#多样食物储备" class="headerlink" title="多样食物储备"></a>多样食物储备</h1><h3 id="冰箱保鲜层"><a href="#冰箱保鲜层" class="headerlink" title="冰箱保鲜层"></a>冰箱保鲜层</h3><pre><code class="hljs">鸡蛋酸奶奶酪</code></pre><p>耐放水果（水果建议储存3-5天量，主要消解最初的紧张 ）</p><pre><code class="hljs">苹果橙子梨子</code></pre><p>蔬菜-建议储备3-5天量（每人每天按300g算）</p><p>新鲜叶菜，根据采购情况补充</p><pre><code class="hljs">耐放叶菜白菜卷心菜菌菇类</code></pre><p>根茎类的耐放蔬菜</p><pre><code class="hljs">萝卜茄子土豆红薯</code></pre><h3 id="冰箱冷冻层存放"><a href="#冰箱冷冻层存放" class="headerlink" title="冰箱冷冻层存放"></a>冰箱冷冻层存放</h3><p>冷冻层空间非常珍贵，根据日常饮食习惯选择，切割后存放更整齐</p><p>冻肉</p><ul><li><ul><li>猪肉-五花肉、排骨、猪蹄…</li><li>牛肉-小包装牛排、冷冻肉片…</li><li>禽肉-鸡鸭腿、鸡排、鸡翅根…</li></ul></li><li><p>冻蔬菜</p></li><li><ul><li>推荐大包装冷冻杂蔬（玉米、胡萝卜、青豆）</li></ul></li><li><p>速冻食品-由于非常占空间，酌情购买</p></li><li><ul><li>速冻水饺</li><li>速冻披萨</li><li>半成品速食品-炸鸡&#x2F;炸薯条…</li></ul></li><li><p>冷冻零食-带包装与肉类分开存储</p></li><li><ul><li>冻蛋糕&#x2F;冰淇淋&#x2F;冰棍&#x2F;奶酪</li></ul></li></ul><h3 id="其他配料-x2F-副食品储备"><a href="#其他配料-x2F-副食品储备" class="headerlink" title="其他配料&#x2F;副食品储备"></a>其他配料&#x2F;副食品储备</h3><p>尽量选择常温环境下可储存的食品</p><pre><code class="hljs">脱水蔬菜干银耳木耳萝卜干笋干……</code></pre><p>牛奶（常温奶）</p><p>豆制品</p><pre><code class="hljs">豆皮豆干豆腐泡</code></pre><p>小菜&#x2F;咸菜</p><pre><code class="hljs">酸豆角酸黄瓜腐乳榨菜……</code></pre><p>零食饮料</p><pre><code class="hljs">饼干能量棒巧克力牛肉棒可乐茶叶咖啡矿泉水</code></pre><h3 id="膳食补充剂"><a href="#膳食补充剂" class="headerlink" title="膳食补充剂"></a>膳食补充剂</h3><p>老人需要维生素D强化配方，孩子补充量酌情减少</p><pre><code class="hljs">钙片膳食纤维片复合维生素片</code></pre><h1 id="精神需求"><a href="#精神需求" class="headerlink" title="精神需求"></a>精神需求</h1><p>失去自由地看电影打游戏很容易腻，多样性高不容易无聊。建议更多地收拾整理，一来清点物资，二来腾出&#x2F;划分更多空间，关在一起不容易起摩擦。</p><p>一些改善睡眠的装备或补充剂</p><p>阅读的环境与材料</p><p>在家运动的设备及保护用具</p><pre><code class="hljs">瑜伽垫跳绳护膝……</code></pre><p>多种多样的探索与娱乐手段</p><pre><code class="hljs">玩具游戏</code></pre><p>小范围种植</p>]]></content>
+    <content type="html"><![CDATA[<blockquote><p><a href="https://www.bilibili.com/video/BV1ZT4y1q7f3">https://www.bilibili.com/video/BV1ZT4y1q7f3</a></p></blockquote><p><img src="/images/image-20220912174221841.png" alt="image-20220912174221841"></p><p><img src="/images/image-20220912174250629.png" alt="image-20220912174250629"></p><p><img src="/images/image-20220912174319177.png" alt="image-20220912174319177"></p><p>王小小: <a href="https://www.kugou.com/singer/767678.html">https://www.kugou.com/singer/767678.html</a></p><blockquote><p>自行车相关知识(转)_骓驰吧_百度贴吧转自: <a href="http://tieba.baidu.com/p/1429645330#0-tieba-1-93069-7eff13ea8df1">http://tieba.baidu.com/p/1429645330#0-tieba-1-93069-7eff13ea8df1</a></p></blockquote><figure class="highlight subunit"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br><span class="line">40</span><br><span class="line">41</span><br><span class="line">42</span><br><span class="line">43</span><br><span class="line">44</span><br></pre></td><td class="code"><pre><code class="hljs subunit">捷安特吧 打开APP<br>21~27速山地车正确变速换挡方法【来自美利达】 凌云ingº 2014<span class="hljs-string">-09</span><span class="hljs-string">-29</span><br><br>问：刚入手一辆山地车，是24速，前3后8，请问下在普通公路什么样档位比较快，还有就是这样的档位时间长会不会对车有影响？骑三十公里的平坦公路什么样的档位适合高速骑行？那比如说我偶尔骑个三十公里用前三后8问题大吗？因为我总感觉2.7不是特别快啊，还有就是停车的档位用什么合适？那请问下长期骑前3后8（平坦公路），对脚有影响吗？<br>答：1.一般情况下，前面的牙盘都用2挡。后面的飞轮用5，6，7(不要用最大档)。也就是说，大多数情况下，都是2-<span class="hljs-string">-5</span>，6，7的组合.这里的‘一般情况’指：起步，一般骑行，最高速度25<span class="hljs-string">-30</span>的骑行。这是有好处的(后面讲)。<br>2.如遇上坡，飞轮减档即可.视坡度大小，变为2-<span class="hljs-string">-4</span>，3，2，1的组合.<br>3.如平坦公路上，要拉高速，则先升后面的飞轮.达到2-<span class="hljs-string">-8</span>的组合。这时速度一般可达30<span class="hljs-string">-35</span>.如要更快的竞技，则再加前面的牙盘，达到3-<span class="hljs-string">-8</span>的最高组合！此时在踏频一定的情况下，速度达到最快，一般35<span class="hljs-string">-40</span>都能达到。此时若要减速，则应先减牙盘，到2-<span class="hljs-string">-8</span>；再减飞轮，到2-<span class="hljs-string">-5</span>，6，7。<br>4.牙盘的1档，除非上山，一般都用不上。<br>注意：<br>提倡2-<span class="hljs-string">-5</span>，6，7的常用组合，是有好处的。<br>一是减轻飞轮的负担，要知道，不正当的操作会影响自行车传动系统的使用寿命，经常使用大输出比的组合，如2-<span class="hljs-string">-8</span>，3-<span class="hljs-string">-8</span>的组合，会使最小的飞轮和最大的牙盘加快磨损。到时候没玩多久就让你换飞轮，你就后悔了。<br>二是减轻起步时的阻力。方便，更快，更轻松的起步。<br>三是保护你的膝盖！长期只用2-<span class="hljs-string">-8</span>，3-<span class="hljs-string">-8</span>的组合，会使膝关节长时间处于紧张、发力状态，我可以保证，这样下去，不用两年，你的膝盖就废了！不可不重视。<br>其实，山地车设计那么多档位的目的，就是让你根据不同的路况和体能选择最合适的档位。山地车本来就不是单纯设计来比赛速度的！如果要比谁骑的快，那就不用山地车了，骑公路车会得到更高的速度。但公路车对坡道，山地的适应性就完全不是一个档次了。你看环法有几个骑山地车的？但越野谁又用公路车呢？所以，不同的车，本来就是设计适用不同的用途。不懂得正确变档，是个费车，费力，费时，不讨好的过程。。很多时候看见一些装骚学生车，等完红灯，仍然用最大的传输比，甚至需要站起来登踏自行车，很酷吗？——只觉得很傻。完全不懂山地车的真谛。那样起步，只会更费车，损伤膝盖，同时起步慢，时间长，降低道路安全性。。<br>真正熟练的山地车选手，会很熟练的根据路况变换档位。道路平坦，速度快起来了就要升档；路况复杂，速度慢，甚至需要停下来重新起步时，就需要提前减档。等完红灯，仍然能很轻松的起步，加速，这才是最正确最安全最省力的做法。。。变档可以很频繁很熟练，熟练的选手甚至每2秒钟就改变一下档位。这就需要你长时间练习了。<br>真正的山地车运动员通常不是去追求一时的速度，而是努力保持自己的踏频，无论何种路况，通过变档，使自己的踏频始终保持在每分钟90次左右最好，以能在不觉得太累和不觉得太轻松的的基础上用某个档位正好实现这个频率就是变速系统的最优使用效果！以这样的最佳状态，最舒服的踏频，才能顺利完成长距离数百公里的骑行。<br>你说，‘感觉2.7不是特别快’，现在你就应该明白，2-<span class="hljs-string">-7</span>本来就不是最快的输出组合，因为这个档位就是设计用于普通道路/中等速度骑行的。也是最省力，磨损最小的档位。如果你要追求速度，请在合适的道路情况下，在体力和速度都拉到30<span class="hljs-string">-35</span>的时候，使用3-<span class="hljs-string">-8</span>的档位(持续时间不要太长，可慢慢练习加长)。<br>收藏<br><br><br>恩 就是这样 一般2<span class="hljs-string">-6</span>为基准 但是最好不要1<span class="hljs-string">-123</span> 3<span class="hljs-string">-89</span> 这样对变速器磨损高 多以飚速3<span class="hljs-string">-56</span>为宜 最好别经常3<span class="hljs-string">-8</span><br><br><br>APP内关注吧<br>21速山地车 骑行档位 配置推荐表<br>起步2*5 巡航3*5 坦途3*6 超车3*7 缓坡2*4 陡坡2*3 攀岩1*3 【个人经验哦，大家可以试试】<br>点赞0评论10<br>山地车吧<br>关注 76W<br>贴子 51.8W<br><br><br>APP内关注吧<br>山地车变速器使用技巧及注意事项27速<br>山地车变速器使用技巧及注意事项27速 27速车指牙盘为3个盘,飞轮齿轮有9个不同速度的变速器.一般认为3*9=27所以简称27速变速器。正确的使用方法是：如<br>点赞0评论10<br>骑行吧<br>关注 163.4W<br>贴子 40W<br><br>APP内关注吧<br>山地车变速器的档位搭配<br>以27速山地车来说。 牙盘3裆只能适用于飞轮的7、8、9档 牙盘2适用于飞轮2、3、4、5、6、7档 牙盘1适用于飞轮1、2、3、4、5档 如24速的话：牙盘3适用7<br><br></code></pre></td></tr></table></figure>]]></content>
     
     
     <categories>
