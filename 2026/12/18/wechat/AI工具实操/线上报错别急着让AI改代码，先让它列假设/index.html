@@ -1,0 +1,1098 @@
+
+
+<!DOCTYPE html>
+<html lang="zh-CN" data-default-color-scheme=auto>
+
+
+
+<head>
+  <meta charset="UTF-8">
+  <link rel="apple-touch-icon" sizes="76x76" href="/img/logo.png">
+  <link rel="icon" href="/img/logo.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, shrink-to-fit=no">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  
+  <meta name="theme-color" content="#2f4154">
+  <meta name="author" content="Chris">
+  <meta name="keywords" content="">
+  
+    <meta name="description" content="一次线上 500，直接问 AI「什么原因」，它给的答案很像真的，改完没用。换成「只列假设 + 用哪条日志验证」之后，40 分钟定位到根因，附两段提示词和五个坑。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="线上报错别急着让 AI 改代码，先让它列假设">
+<meta property="og:url" content="https://chris-z-su.github.io/2026/12/18/wechat/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/%E7%BA%BF%E4%B8%8A%E6%8A%A5%E9%94%99%E5%88%AB%E6%80%A5%E7%9D%80%E8%AE%A9AI%E6%94%B9%E4%BB%A3%E7%A0%81%EF%BC%8C%E5%85%88%E8%AE%A9%E5%AE%83%E5%88%97%E5%81%87%E8%AE%BE/index.html">
+<meta property="og:site_name" content="Bookpackage">
+<meta property="og:description" content="一次线上 500，直接问 AI「什么原因」，它给的答案很像真的，改完没用。换成「只列假设 + 用哪条日志验证」之后，40 分钟定位到根因，附两段提示词和五个坑。">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://chris-z-su.github.io/images/wechat/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/ai-incident/wechat-incident-cover.jpg">
+<meta property="og:image" content="https://chris-z-su.github.io/images/wechat/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/ai-incident/wechat-incident-hypothesis.jpg">
+<meta property="article:published_time" content="2026-12-18T00:00:00.000Z">
+<meta property="article:modified_time" content="2026-12-18T00:00:00.000Z">
+<meta property="article:author" content="Chris">
+<meta property="article:tag" content="AI工具">
+<meta property="article:tag" content="工作流">
+<meta property="article:tag" content="效率">
+<meta property="article:tag" content="职场">
+<meta property="article:tag" content="故障排查">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://chris-z-su.github.io/images/wechat/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/ai-incident/wechat-incident-cover.jpg">
+  
+  
+  <title>线上报错别急着让 AI 改代码，先让它列假设 - Bookpackage</title>
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/twitter-bootstrap/4.6.1/css/bootstrap.min.css" />
+
+
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/github-markdown-css/4.0.0/github-markdown.min.css" />
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/hint.css/2.7.0/hint.min.css" />
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/fancybox/3.5.7/jquery.fancybox.min.css" />
+
+
+
+<!-- 主题依赖的图标库，不要自行修改 -->
+<!-- Do not modify the link that theme dependent icons -->
+
+<link rel="stylesheet" href="//at.alicdn.com/t/font_1749284_hj8rtnfg7um.css">
+
+
+
+<link rel="stylesheet" href="//at.alicdn.com/t/font_1736178_lbnruvf0jn.css">
+
+
+<link  rel="stylesheet" href="/css/main.css" />
+
+
+  <link id="highlight-css" rel="stylesheet" href="/css/highlight.css" />
+  
+    <link id="highlight-css-dark" rel="stylesheet" href="/css/highlight-dark.css" />
+  
+
+
+
+  
+<link rel="stylesheet" href="/css/iconfont_pdf/iconfont.css">
+<link rel="stylesheet" href="/css/iconfont_yule/iconfont.css">
+<link rel="stylesheet" href="/css/iconfont_music/iconfont.css">
+<link rel="stylesheet" href="/css/iconfont_xiangce/iconfont.css">
+<link rel="stylesheet" href="/css/iconfont_shipin/iconfont.css">
+<link rel="stylesheet" href="/css/iconfont_bookmark/iconfont.css">
+
+
+
+  <script id="fluid-configs">
+    var Fluid = window.Fluid || {};
+    var CONFIG = {"hostname":"chris-z-su.github.io","root":"/","version":"1.8.14","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"right","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":1},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":true,"baidu":null,"google":null,"gtag":null,"tencent":{"sid":null,"cid":null},"woyaola":null,"cnzz":null,"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":false}},"search_path":"/local-search.xml"};
+  </script>
+  <script  src="/js/utils.js" ></script>
+  <script  src="/js/color-schema.js" ></script>
+
+  
+<meta name="generator" content="Hexo 6.3.0"></head>
+
+
+<body>
+  
+
+  <header>
+    
+
+<div class="header-inner" style="height: 70vh;">
+  <nav id="navbar" class="navbar fixed-top  navbar-expand-lg navbar-dark scrolling-navbar">
+  <div class="container">
+    <a class="navbar-brand" href="/">
+      <strong>Bookpackage</strong>
+    </a>
+
+    <button id="navbar-toggler-btn" class="navbar-toggler" type="button" data-toggle="collapse"
+            data-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <div class="animated-icon"><span></span><span></span><span></span></div>
+    </button>
+
+    <!-- Collapsible content -->
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ml-auto text-center">
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/">
+                <i class="iconfont icon-home-fill"></i>
+                首页
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/archives/">
+                <i class="iconfont icon-archive-fill"></i>
+                归档
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/categories/">
+                <i class="iconfont icon-category-fill"></i>
+                分类
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/tags/">
+                <i class="iconfont icon-tags-fill"></i>
+                标签
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/pdf/">
+                <i class="iconfont icon-pdf"></i>
+                资料
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" target="_self" href="javascript:;" role="button"
+                 data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                <i class="iconfont icon-wenhuayule"></i>
+                娱乐
+              </a>
+              <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                
+                  
+                  
+                  
+                  <a class="dropdown-item" href="/music/">
+                    <i class="iconfont icon-yinle"></i>
+                    音乐
+                  </a>
+                
+                  
+                  
+                  
+                  <a class="dropdown-item" href="/galleries/">
+                    <i class="iconfont icon-xiangce"></i>
+                    相册
+                  </a>
+                
+                  
+                  
+                  
+                  <a class="dropdown-item" href="/movies/">
+                    <i class="iconfont icon-shipin"></i>
+                    视频
+                  </a>
+                
+                  
+                  
+                  
+                  <a class="dropdown-item" target="_blank" rel="noopener" href="https://y.qq.com/">
+                    
+                    QQ音乐
+                  </a>
+                
+                  
+                  
+                  
+                  <a class="dropdown-item" target="_blank" rel="noopener" href="https://v.qq.com/">
+                    
+                    腾讯视频
+                  </a>
+                
+                  
+                  
+                  
+                  <a class="dropdown-item" href="/games/yueting/index.html">
+                    
+                    悦听音乐
+                  </a>
+                
+              </div>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" target="_self" href="javascript:;" role="button"
+                 data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                <i class="iconfont icon-yule"></i>
+                游戏
+              </a>
+              <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                
+                  
+                  
+                  
+                  <a class="dropdown-item" href="/games/zhuhe/index.html">
+                    
+                    爱的魔力转圈圈
+                  </a>
+                
+                  
+                  
+                  
+                  <a class="dropdown-item" href="/games/3Dphoto/index.html">
+                    
+                    3D相册
+                  </a>
+                
+                  
+                  
+                  
+                  <a class="dropdown-item" href="/games/caisse/index.html">
+                    
+                    重力感应相册
+                  </a>
+                
+                  
+                  
+                  
+                  <a class="dropdown-item" href="/games/tower-defense/src/td.html">
+                    
+                    塔防
+                  </a>
+                
+                  
+                  
+                  
+                  <a class="dropdown-item" href="/games/adarkroom/index.html">
+                    
+                    小黑屋
+                  </a>
+                
+                  
+                  
+                  
+                  <a class="dropdown-item" href="/games/react-tetris/index.html">
+                    
+                    俄罗斯方块
+                  </a>
+                
+                  
+                  
+                  
+                  <a class="dropdown-item" href="/games/h5zwjs/index.html">
+                    
+                    植物大战僵尸
+                  </a>
+                
+                  
+                  
+                  
+                  <a class="dropdown-item" href="/games/create/index.html">
+                    
+                    造房子
+                  </a>
+                
+                  
+                  
+                  
+                  <a class="dropdown-item" href="/games/chinese_chess/index.html">
+                    
+                    中国象棋
+                  </a>
+                
+                  
+                  
+                  
+                  <a class="dropdown-item" href="/games/clock/index.html">
+                    
+                    H5时钟
+                  </a>
+                
+                  
+                  
+                  
+                  <a class="dropdown-item" href="/games/UniverseSim/index.html">
+                    
+                    三体模拟程序
+                  </a>
+                
+                  
+                  
+                  
+                  <a class="dropdown-item" href="/games/muboard/muboard.html">
+                    
+                    数学白板工具
+                  </a>
+                
+                  
+                  
+                  
+                  <a class="dropdown-item" href="/games/%E6%98%A5%E8%8A%82%E5%80%92%E8%AE%A1%E6%97%B6/index.html">
+                    
+                    春节倒计时
+                  </a>
+                
+                  
+                  
+                  
+                  <a class="dropdown-item" href="/games/BullshitGenerator/index.html">
+                    
+                    狗屁不通文章生成器
+                  </a>
+                
+              </div>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="https://chris-z-su.github.io/NavigationPage/">
+                <i class="iconfont icon-bookmark_icon"></i>
+                导航
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/about/">
+                <i class="iconfont icon-user-fill"></i>
+                关于
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/links/">
+                <i class="iconfont icon-link-fill"></i>
+                友链
+              </a>
+            </li>
+          
+        
+        
+          <li class="nav-item" id="search-btn">
+            <a class="nav-link" target="_self" href="javascript:;" data-toggle="modal" data-target="#modalSearch" aria-label="Search">
+              &nbsp;<i class="iconfont icon-search"></i>&nbsp;
+            </a>
+          </li>
+          
+        
+        
+          <li class="nav-item" id="color-toggle-btn">
+            <a class="nav-link" target="_self" href="javascript:;" aria-label="Color Toggle">&nbsp;<i
+                class="iconfont icon-dark" id="color-toggle-icon"></i>&nbsp;</a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  
+
+<div id="banner" class="banner" parallax=true
+     style="background: url('/img/3.jpg') no-repeat center center; background-size: cover;">
+  <div class="full-bg-img">
+    <div class="mask flex-center" style="background-color: rgba(0, 0, 0, 0.3)">
+      <div class="banner-text text-center fade-in-up">
+        <div class="h2">
+          
+            <span id="subtitle" data-typed-text="线上报错别急着让 AI 改代码，先让它列假设"></span>
+          
+        </div>
+
+        
+          
+  <div class="mt-3">
+    
+      <span class="post-meta mr-2">
+        <i class="iconfont icon-author" aria-hidden="true"></i>
+        Chris
+      </span>
+    
+    
+      <span class="post-meta">
+        <i class="iconfont icon-date-fill" aria-hidden="true"></i>
+        <time datetime="2026-12-18 08:00" pubdate>
+          2026年12月18日 早上
+        </time>
+      </span>
+    
+  </div>
+
+  <div class="mt-1">
+    
+      <span class="post-meta mr-2">
+        <i class="iconfont icon-chart"></i>
+        
+          <!-- compatible with older versions-->
+          2.8k 字
+        
+      </span>
+    
+
+    
+      <span class="post-meta mr-2">
+        <i class="iconfont icon-clock-fill"></i>
+        
+        
+        
+          <!-- compatible with older versions-->
+          24 分钟
+        
+      </span>
+    
+
+    
+    
+      
+        <span id="busuanzi_container_page_pv" style="display: none">
+          <i class="iconfont icon-eye" aria-hidden="true"></i>
+          <span id="busuanzi_value_page_pv"></span> 次
+        </span>
+        
+      
+    
+  </div>
+
+
+        
+      </div>
+
+      
+    </div>
+  </div>
+</div>
+
+</div>
+
+  </header>
+
+  <main>
+    
+      
+
+<div class="container-fluid nopadding-x">
+  <div class="row nomargin-x">
+    <div class="side-col d-none d-lg-block col-lg-2">
+      
+
+    </div>
+
+    <div class="col-lg-8 nopadding-x-md">
+      <div class="container nopadding-x-md" id="board-ctn">
+        <div id="board">
+          <article class="post-content mx-auto">
+            <!-- SEO header -->
+            <h1 style="display: none">线上报错别急着让 AI 改代码，先让它列假设</h1>
+            
+              <p class="note note-info">
+                
+                  
+                    <!-- compatible with older versions-->
+                    本文最后更新于：14 小时前
+                  
+                
+              </p>
+            
+            <div class="markdown-body">
+              
+              <p>上周三下午，订单接口开始报 500，每分钟十几个。日志两千多行，三个人围着两台电脑看了四十分钟，谁也不敢说自己找到的是根因。</p>
+<p>我把日志丢给 AI，问它「什么原因导致的」。</p>
+<p>它答得特别像真的：数据库连接池被打满，建议把 <code>maximum-pool-size</code> 从 10 调到 30。语气笃定，连配置项名字都写对了。</p>
+<p>我改完，重启，报错照旧。</p>
+<p>这件事让我换了个用法。现在我不问它「原因是什么」，我让它「列出所有可能，并告诉我用哪一行日志可以排除掉」。</p>
+<p><img src="/images/wechat/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/ai-incident/wechat-incident-cover.jpg" srcset="/img/loading.gif" lazyload alt="深夜里亮着终端窗口的屏幕"></p>
+<h2 id="为什么直接问原因，它一定给你一个原因"><a href="#为什么直接问原因，它一定给你一个原因" class="headerlink" title="为什么直接问原因，它一定给你一个原因"></a>为什么直接问原因，它一定给你一个原因</h2><p>因为它被训练成「回答问题的助手」，不是「提假设的同事」。你问原因，它就挑一个统计上最常见的原因给你，再配上一段听起来很专业的解释。</p>
+<p>问题不在于它错，而在于它的答案没有成本。它不需要为「连接池耗尽」这个判断负责，也不需要去想：如果是连接池的问题，为什么报错集中在这一个接口，而不是全站。</p>
+<p>更麻烦的是，一个具体的错误答案比「不知道」更消耗人。我们照着它的方向查了半小时，等于被它带进了一条死胡同。</p>
+<p>后来我把它从「诊断者」改成「假设生成器」，情况就变了。</p>
+<h2 id="第一步：先给事实，不给判断"><a href="#第一步：先给事实，不给判断" class="headerlink" title="第一步：先给事实，不给判断"></a>第一步：先给事实，不给判断</h2><p>这一步最容易被忽略。很多人贴日志的时候顺手写一句「好像是数据库的问题」，这一句就把 AI 的思考锁死了。</p>
+<p>我现在固定这么给材料：</p>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br></pre></td><td class="code"><pre><code class="hljs text">背景：Java 服务，Spring Boot 3.1，部署在 4 台机器上，前面有 Nginx。<br>现象：上周三 14:20 起，/api/order/detail 接口 500，每分钟 10-20 次，<br>      其他接口正常，4 台机器都在报。<br><br>最近变更（按时间倒序）：<br>1. 14:05 上线一版，只改了优惠券计算逻辑<br>2. 13:30 给 Redis 加了一个新的 key 前缀<br>3. 昨天下午扩容了一台机器<br><br>下面是报错堆栈和 14:18-14:26 的相关日志，共 120 行：<br>（贴日志）<br></code></pre></td></tr></table></figure>
+
+<p>三个要点：一是说清「什么正常」，比说什么不正常更有用——「其他接口正常」直接排除了连接池和数据库整体故障。二是列出最近变更，很多线上问题的答案就藏在这三条里。三是给时间窗口，不要贴一堆没时间戳的日志。</p>
+<h2 id="第二步：要假设表，不要结论"><a href="#第二步：要假设表，不要结论" class="headerlink" title="第二步：要假设表，不要结论"></a>第二步：要假设表，不要结论</h2><p>这是整个流程里最关键的一段提示词，我基本没改过：</p>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br></pre></td><td class="code"><pre><code class="hljs text">你是我的排查搭档，现在不要下结论，也不要给修复方案。<br><br>基于我给的日志和变更记录，输出一张假设表，最多 5 条，按「验证成本从低到高」排序。<br>每条格式：<br><br>假设：一句话<br>支持证据：引用日志里的原文行（必须能在我给的日志里找到，找不到就写「无」）<br>反证：哪些现象和这个假设矛盾（没有就写「无」）<br>验证方法：一条具体命令或一次操作，10 分钟内能做完<br>如果验证后成立，下一步看哪里<br><br>规则：<br>- 不要引用我没给你的报错内容<br>- 不要建议加 try-catch、加重试、重启这类掩盖问题的做法<br>- 不确定的地方直接写「不确定」<br></code></pre></td></tr></table></figure>
+
+<p>它给我的第一张表是这样的（我摘了三条）：</p>
+<table>
+<thead>
+<tr>
+<th>假设</th>
+<th>支持证据</th>
+<th>反证</th>
+<th>验证方法</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>优惠券逻辑对空值未判空，特定用户触发 NPE</td>
+<td>堆栈里有 <code>CouponService.calc</code></td>
+<td>只有 1&#x2F;4 请求失败，不是全部</td>
+<td>按 userId 在日志里 grep，看是否集中在某一批用户</td>
+</tr>
+<tr>
+<td>新 Redis key 前缀与旧数据冲突，取到脏数据</td>
+<td>14:05 上线时间吻合</td>
+<td>报错是 500 不是超时</td>
+<td><code>redis-cli --scan --pattern &#39;cp:*&#39;</code> 看是否存在两套前缀</td>
+</tr>
+<tr>
+<td>某台机器配置未同步</td>
+<td>4 台都报错</td>
+<td>与「4 台都报」互相矛盾</td>
+<td>对比 4 台机器的环境变量</td>
+</tr>
+</tbody></table>
+<p>第三行它自己标了「与现象矛盾」，这一条我特别喜欢。它没有硬凑五条像样的假设，而是把矛盾点写出来了。</p>
+<p>真凶是第二条。14:05 的改动确实动了缓存 key，新老前缀并存，部分用户读到了另一种结构的脏数据，反序列化时抛异常。第一条的 NPE 是结果不是原因。</p>
+<h2 id="第三步：一次只验证一条，把结果贴回去"><a href="#第三步：一次只验证一条，把结果贴回去" class="headerlink" title="第三步：一次只验证一条，把结果贴回去"></a>第三步：一次只验证一条，把结果贴回去</h2><p>假设表的用法是「排队验证」，不是「全都验证」。</p>
+<p>我按顺序做第一条：grep 了报错的 userId，发现分散在上百个用户，排除。然后我把这个结论贴回对话：</p>
+<figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><code class="hljs text">假设 1 已排除：报错 userId 分散在 137 个用户，无集中特征。<br>假设 2 请给出更具体的验证步骤，包括我要看哪个 key 的 value 结构。<br>其他假设先不动。<br></code></pre></td></tr></table></figure>
+
+<p>它接着给了我三行 <code>redis-cli</code> 命令和预期输出。我照着跑，第二行就看到了结构不对的 value。</p>
+<p>这一步的价值在于：<strong>它的判断可以被日志反驳</strong>。前面那种「直接给原因」的用法里，它的答案是终点；改成假设表之后，答案是待验证的中间产物，验证权在我手上。</p>
+<p><img src="/images/wechat/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/ai-incident/wechat-incident-hypothesis.jpg" srcset="/img/loading.gif" lazyload alt="便签纸上手写的假设清单"></p>
+<h2 id="第四步：复盘让它写，判断还是自己来"><a href="#第四步：复盘让它写，判断还是自己来" class="headerlink" title="第四步：复盘让它写，判断还是自己来"></a>第四步：复盘让它写，判断还是自己来</h2><p>问题解决之后，我让它按时间线写一份复盘初稿：什么时候发现、怎么排除、根因是什么、影响多少订单、改进项三条。</p>
+<p>这一步它做得比我快，因为它能把我贴过的所有日志按时间顺序重排，我自己翻聊天记录反而更慢。</p>
+<p>但它写的改进项经常是「加强代码审查」「完善监控告警」这种正确但没用的话。我的做法是要求它必须写成可执行的动作，比如「优惠券缓存 key 加版本号，旧 key 设 7 天过期」「订单详情接口加空值断言，失败时打 userId」。</p>
+<h2 id="五个坑"><a href="#五个坑" class="headerlink" title="五个坑"></a>五个坑</h2><p><strong>它会先猜「最常见」的原因。</strong> 连接池、超时、OOM，这三个词在它的答案里出现频率高得离谱。如果你不说清「什么正常」，它就会往这三个方向带。</p>
+<p><strong>它会建议直接改代码。</strong> 让它给方案，十次有八次会建议加 try-catch 或者加重试。这类建议能立刻让报错消失，但问题还在，只是被藏起来了。所以我在提示词里明写禁止。</p>
+<p><strong>日志太长时它只读头尾。</strong> 我试过贴 800 行日志，它引用的全是开头 50 行和最后 20 行，中间那段真正的异常被跳过了。现在我把日志切成 120 行一段，一次一段。</p>
+<p><strong>它会编造日志里没有的行。</strong> 尤其是当你问「有没有可能是 X」的时候，它很容易顺着你造一条「支持 X 的日志」。所以要求它「引用原文，找不到写无」是必须的，我每次都会在日志里搜它引用的那句话。</p>
+<p><strong>它不认你的版本。</strong> Spring Boot 2 和 3 的配置项、Redis 客户端的行为都不一样，它给的建议经常是几年前的写法。涉及版本相关的结论，我都要去官方文档核一遍。</p>
+<h2 id="时间账"><a href="#时间账" class="headerlink" title="时间账"></a>时间账</h2><ul>
+<li>定位：上一次同类问题 3 个人 2 小时 → 这次 40 分钟（含验证）</li>
+<li>复盘初稿：平时 1 小时 → 15 分钟改完</li>
+<li>误判成本：第一次听它的答案，白改配置 + 重启，浪费 25 分钟</li>
+</ul>
+<p>省下来的时间不是「查得更快」，而是「不用同时记住五条线索」。人排查问题的时候，脑子里同时挂着四五个猜想，每个都要记住证据，很容易乱；假设表把这件事外包出去了，我只负责按顺序验证。</p>
+<h2 id="现在的位置"><a href="#现在的位置" class="headerlink" title="现在的位置"></a>现在的位置</h2><p>我对这类工具的判断标准是：<strong>它可以帮我生成假设，但不能帮我宣布结论。</strong></p>
+<p>生成假设这件事，多一条少一条都无所谓，错了也不致命，正好是它擅长的。宣布结论这件事，代价落在线上、落在用户身上，必须有人签字。</p>
+<p>如果你也在排查线上问题，下次别问它「什么原因」。让它列五条假设，每条附上「用哪行日志可以排除」，然后你自己一条一条划掉。你会发现划掉的过程，比它给的答案值钱。</p>
+<p>顺带一句：这套方法不限于代码。任何「症状清楚、原因不明」的事，都可以让它先列假设——家里网速慢、打印机连不上、孩子成绩掉了，它列得比你想的全，验证还得你自己来。</p>
+
+              
+            </div>
+            
+            <!-- 打赏模块，参考：https://blog.kukmoon.com/7bf76e1d.html -->
+            <div style="text-align: center; margin: auto;"><!--自己添加的打赏模块：开始-->
+              
+            </div> <!--自己添加的打赏模块：结束-->
+
+            <hr/>
+            <div>
+              <div class="post-metas my-3">
+  
+    <div class="post-meta mr-3 d-flex align-items-center">
+      <i class="iconfont icon-category"></i>
+      
+
+<span class="category-chains">
+  
+  
+    
+      <span class="category-chain">
+        
+  <a href="/categories/%E5%85%AC%E4%BC%97%E5%8F%B7/" class="category-chain-item">公众号</a>
+  
+  
+    <span>></span>
+    
+  <a href="/categories/%E5%85%AC%E4%BC%97%E5%8F%B7/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/" class="category-chain-item">AI工具实操</a>
+  
+  
+
+  
+
+      </span>
+    
+  
+</span>
+
+    </div>
+  
+  
+    <div class="post-meta">
+      <i class="iconfont icon-tags"></i>
+      
+        <a href="/tags/AI%E5%B7%A5%E5%85%B7/">#AI工具</a>
+      
+        <a href="/tags/%E5%B7%A5%E4%BD%9C%E6%B5%81/">#工作流</a>
+      
+        <a href="/tags/%E6%95%88%E7%8E%87/">#效率</a>
+      
+        <a href="/tags/%E8%81%8C%E5%9C%BA/">#职场</a>
+      
+        <a href="/tags/%E6%95%85%E9%9A%9C%E6%8E%92%E6%9F%A5/">#故障排查</a>
+      
+    </div>
+  
+</div>
+
+
+              
+  
+
+  <div class="license-box my-3">
+    <div class="license-title">
+      <div>线上报错别急着让 AI 改代码，先让它列假设</div>
+      <div>https://chris-z-su.github.io/2026/12/18/wechat/AI工具实操/线上报错别急着让AI改代码，先让它列假设/</div>
+    </div>
+    <div class="license-meta">
+      
+        <div class="license-meta-item">
+          <div>作者</div>
+          <div>Chris</div>
+        </div>
+      
+      
+        <div class="license-meta-item license-meta-date">
+          <div>发布于</div>
+          <div>2026年12月18日</div>
+        </div>
+      
+      
+      <div class="license-meta-item">
+        <div>许可协议</div>
+        <div>
+          
+            
+            
+              <a target="_blank" href="https://creativecommons.org/licenses/by/4.0/">
+              <span class="hint--top hint--rounded" aria-label="BY - 署名">
+                <i class="iconfont icon-by"></i>
+              </span>
+              </a>
+            
+          
+        </div>
+      </div>
+    </div>
+    <div class="license-icon iconfont"></div>
+  </div>
+
+
+
+              
+                <div class="post-prevnext my-3">
+                  <article class="post-prev col-6">
+                    
+                    
+                  </article>
+                  <article class="post-next col-6">
+                    
+                    
+                      <a href="/2026/12/18/xiaohongshu/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/%E7%BA%BF%E4%B8%8A%E6%8C%82%E4%BA%86%E5%88%AB%E6%85%8C%EF%BC%8C%E5%85%88%E8%AE%A9AI%E5%88%97%E5%81%87%E8%AE%BE/" title="线上挂了别慌，先让 AI 列假设">
+                        <span class="hidden-mobile">线上挂了别慌，先让 AI 列假设</span>
+                        <span class="visible-mobile">下一篇</span>
+                        <i class="iconfont icon-arrowright"></i>
+                      </a>
+                    
+                  </article>
+                </div>
+              
+            </div>
+
+            
+  <article id="comments" lazyload>
+    
+  <div id="gitalk-container"></div>
+  <script type="text/javascript">
+    Fluid.utils.loadComments('#gitalk-container', function() {
+      Fluid.utils.createCssLink('/css/gitalk.css')
+      Fluid.utils.createScript('https://lib.baomitu.com/gitalk/1.7.2/gitalk.min.js', function() {
+        var options = Object.assign(
+          {"clientID":"6809b6d7b005b26f279f","clientSecret":"ce8b843f080f2b78f23fc0a19607785882fb66fb","repo":"chris-z-su.github.io","owner":"Chris-z-su","admin":["Chris-z-su"],"language":"zh-CN","labels":["Gitalk"],"perPage":10,"pagerDirection":"last","distractionFreeMode":false,"createIssueManually":true,"proxy":"https://netnr-proxy.cloudno.de/https://github.com/login/oauth/access_token"},
+          {
+            id: '44c973d17d8f234c73419aeccea22847'
+          }
+        )
+        var gitalk = new Gitalk(options);
+        gitalk.render('gitalk-container');
+      });
+    });
+  </script>
+  <noscript>Please enable JavaScript to view the comments</noscript>
+
+
+  </article>
+
+
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <div class="side-col d-none d-lg-block col-lg-2">
+      
+  <aside class="sidebar" style="margin-left: -1rem">
+    <div id="toc">
+  <p class="toc-header"><i class="iconfont icon-list"></i>&nbsp;目录</p>
+  <div class="toc-body" id="toc-body"></div>
+</div>
+
+
+
+  </aside>
+
+
+    </div>
+  </div>
+</div>
+
+
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+
+
+
+<!-- 页面点击小红心 -->
+<!-- <script type="text/javascript" src="/js/love.js"></script> -->
+<!--单击显示文字 -->
+<!-- <script type="text/javascript" src="/js/jquery-3.1.1.min.js"></script> -->
+<!-- <script type="text/javascript" src="/js/click_show_text.js"></script> -->
+<!--浏览器搞笑标题-->
+<script type="text/javascript" src="/js/FunnyTitle.js"></script>
+
+    
+
+    
+      <a id="scroll-top-button" aria-label="TOP" href="#" role="button">
+        <i class="iconfont icon-arrowup" aria-hidden="true"></i>
+      </a>
+    
+
+    
+      <div class="modal fade" id="modalSearch" tabindex="-1" role="dialog" aria-labelledby="ModalLabel"
+     aria-hidden="true">
+  <div class="modal-dialog modal-dialog-scrollable modal-lg" role="document">
+    <div class="modal-content">
+      <div class="modal-header text-center">
+        <h4 class="modal-title w-100 font-weight-bold">搜索</h4>
+        <button type="button" id="local-search-close" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body mx-3">
+        <div class="md-form mb-5">
+          <input type="text" id="local-search-input" class="form-control validate">
+          <label data-error="x" data-success="v" for="local-search-input">关键词</label>
+        </div>
+        <div class="list-group" id="local-search-result"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+    
+
+    
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+  
+    <div class="footer-content">
+       <a href="https://hexo.io" target="_blank" rel="nofollow noopener"><span>Hexo</span></a> <i class="iconfont icon-love"></i> <a href="https://github.com/fluid-dev/hexo-theme-fluid" target="_blank" rel="nofollow noopener"><span>Fluid</span></a> 
+    </div>
+  
+  
+    <div class="statistics">
+  
+  
+
+  
+    
+      <span id="busuanzi_container_site_pv" style="display: none">
+        总访问量 
+        <span id="busuanzi_value_site_pv"></span>
+         次
+      </span>
+    
+    
+      <span id="busuanzi_container_site_uv" style="display: none">
+        总访客数 
+        <span id="busuanzi_value_site_uv"></span>
+         人
+      </span>
+    
+    
+  
+</div>
+
+  
+  
+  
+</div>
+
+  </footer>
+
+  <!-- Scripts -->
+  
+  <script  src="https://lib.baomitu.com/nprogress/0.2.0/nprogress.min.js" ></script>
+  <link  rel="stylesheet" href="https://lib.baomitu.com/nprogress/0.2.0/nprogress.min.css" />
+
+  <script>
+    NProgress.configure({"showSpinner":false,"trickleSpeed":100})
+    NProgress.start()
+    window.addEventListener('load', function() {
+      NProgress.done();
+    })
+  </script>
+
+
+<script  src="https://lib.baomitu.com/jquery/3.6.0/jquery.min.js" ></script>
+<script  src="https://lib.baomitu.com/twitter-bootstrap/4.6.1/js/bootstrap.min.js" ></script>
+<script  src="/js/events.js" ></script>
+<script  src="/js/plugins.js" ></script>
+
+
+  <script  src="https://lib.baomitu.com/typed.js/2.0.12/typed.min.js" ></script>
+  <script>
+    (function (window, document) {
+      var typing = Fluid.plugins.typing;
+      var subtitle = document.getElementById('subtitle');
+      if (!subtitle || !typing) {
+        return;
+      }
+      var text = subtitle.getAttribute('data-typed-text');
+      
+        typing(text);
+      
+    })(window, document);
+  </script>
+
+
+
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+
+
+
+  
+    <script  src="/js/img-lazyload.js" ></script>
+  
+
+
+
+
+  
+<script>
+  Fluid.utils.createScript('https://lib.baomitu.com/tocbot/4.18.0/tocbot.min.js', function() {
+    var toc = jQuery('#toc');
+    if (toc.length === 0 || !window.tocbot) { return; }
+    var boardCtn = jQuery('#board-ctn');
+    var boardTop = boardCtn.offset().top;
+
+    window.tocbot.init({
+      tocSelector     : '#toc-body',
+      contentSelector : '.markdown-body',
+      headingSelector : CONFIG.toc.headingSelector || 'h1,h2,h3,h4,h5,h6',
+      linkClass       : 'tocbot-link',
+      activeLinkClass : 'tocbot-active-link',
+      listClass       : 'tocbot-list',
+      isCollapsedClass: 'tocbot-is-collapsed',
+      collapsibleClass: 'tocbot-is-collapsible',
+      collapseDepth   : CONFIG.toc.collapseDepth || 0,
+      scrollSmooth    : true,
+      headingsOffset  : -boardTop
+    });
+    if (toc.find('.toc-list-item').length > 0) {
+      toc.css('visibility', 'visible');
+    }
+  });
+</script>
+
+
+  <script>
+  (function() {
+    var enableLang = CONFIG.code_language.enable && CONFIG.code_language.default;
+    var enableCopy = CONFIG.copy_btn;
+    if (!enableLang && !enableCopy) {
+      return;
+    }
+
+    function getBgClass(ele) {
+      return Fluid.utils.getBackgroundLightness(ele) >= 0 ? 'code-widget-light' : 'code-widget-dark';
+    }
+
+    var copyTmpl = '';
+    copyTmpl += '<div class="code-widget">';
+    copyTmpl += 'LANG';
+    copyTmpl += '</div>';
+    jQuery('.markdown-body pre').each(function() {
+      var $pre = jQuery(this);
+      if ($pre.find('code.mermaid').length > 0) {
+        return;
+      }
+      if ($pre.find('span.line').length > 0) {
+        return;
+      }
+
+      var lang = '';
+
+      if (enableLang) {
+        lang = CONFIG.code_language.default;
+        if ($pre[0].children.length > 0 && $pre[0].children[0].classList.length >= 2 && $pre.children().hasClass('hljs')) {
+          lang = $pre[0].children[0].classList[1];
+        } else if ($pre[0].getAttribute('data-language')) {
+          lang = $pre[0].getAttribute('data-language');
+        } else if ($pre.parent().hasClass('sourceCode') && $pre[0].children.length > 0 && $pre[0].children[0].classList.length >= 2) {
+          lang = $pre[0].children[0].classList[1];
+          $pre.parent().addClass('code-wrapper');
+        } else if ($pre.parent().hasClass('markdown-body') && $pre[0].classList.length === 0) {
+          $pre.wrap('<div class="code-wrapper"></div>');
+        }
+        lang = lang.toUpperCase().replace('NONE', CONFIG.code_language.default);
+      }
+      $pre.append(copyTmpl.replace('LANG', lang).replace('code-widget">',
+        getBgClass($pre[0]) + (enableCopy ? ' code-widget copy-btn" data-clipboard-snippet><i class="iconfont icon-copy"></i>' : ' code-widget">')));
+
+      if (enableCopy) {
+        Fluid.utils.createScript('https://lib.baomitu.com/clipboard.js/2.0.10/clipboard.min.js', function() {
+          var clipboard = new window.ClipboardJS('.copy-btn', {
+            target: function(trigger) {
+              var nodes = trigger.parentNode.childNodes;
+              for (var i = 0; i < nodes.length; i++) {
+                if (nodes[i].tagName === 'CODE') {
+                  return nodes[i];
+                }
+              }
+            }
+          });
+          clipboard.on('success', function(e) {
+            e.clearSelection();
+            e.trigger.innerHTML = e.trigger.innerHTML.replace('icon-copy', 'icon-success');
+            setTimeout(function() {
+              e.trigger.innerHTML = e.trigger.innerHTML.replace('icon-success', 'icon-copy');
+            }, 2000);
+          });
+        });
+      }
+    });
+  })();
+</script>
+
+
+  
+<script>
+  Fluid.utils.createScript('https://lib.baomitu.com/anchor-js/4.3.1/anchor.min.js', function() {
+    window.anchors.options = {
+      placement: CONFIG.anchorjs.placement,
+      visible  : CONFIG.anchorjs.visible
+    };
+    if (CONFIG.anchorjs.icon) {
+      window.anchors.options.icon = CONFIG.anchorjs.icon;
+    }
+    var el = (CONFIG.anchorjs.element || 'h1,h2,h3,h4,h5,h6').split(',');
+    var res = [];
+    for (var item of el) {
+      res.push('.markdown-body > ' + item.trim());
+    }
+    if (CONFIG.anchorjs.placement === 'left') {
+      window.anchors.options.class = 'anchorjs-link-left';
+    }
+    window.anchors.add(res.join(', '));
+  });
+</script>
+
+
+  
+<script>
+  Fluid.utils.createScript('https://lib.baomitu.com/fancybox/3.5.7/jquery.fancybox.min.js', function() {
+    Fluid.plugins.fancyBox();
+  });
+</script>
+
+
+  <script>Fluid.plugins.imageCaption();</script>
+
+  <script  src="/js/local-search.js" ></script>
+
+  <script defer src="/js/busuanzi.pure.mini.js" ></script>
+
+
+
+
+
+<!-- 主题的启动项，将它保持在最底部 -->
+<!-- the boot of the theme, keep it at the bottom -->
+<script  src="/js/boot.js" ></script>
+
+
+  
+
+  <noscript>
+    <div class="noscript-warning">博客在允许 JavaScript 运行的环境下浏览效果更佳</div>
+  </noscript>
+</body>
+</html>
