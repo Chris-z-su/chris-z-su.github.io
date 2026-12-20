@@ -4,6 +4,146 @@
   
   
   <entry>
+    <title>做 PPT 憋两小时，现在 30 分钟交稿</title>
+    <link href="/2026/12/20/xiaohongshu/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/%E5%81%9A%20PPT%20%E6%86%8B%E4%B8%A4%E5%B0%8F%E6%97%B6%EF%BC%8C%E7%8E%B0%E5%9C%A8%2030%20%E5%88%86%E9%92%9F%E4%BA%A4%E7%A8%BF/"/>
+    <url>/2026/12/20/xiaohongshu/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/%E5%81%9A%20PPT%20%E6%86%8B%E4%B8%A4%E5%B0%8F%E6%97%B6%EF%BC%8C%E7%8E%B0%E5%9C%A8%2030%20%E5%88%86%E9%92%9F%E4%BA%A4%E7%A8%BF/</url>
+    
+    <content type="html"><![CDATA[<p><img src="/images/xiaohongshu/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/ai-ppt-outline/xhs-ppt-cover.jpg" alt="深夜在笔记本上改 PPT 的背影"></p><p>周四下午 4 点接到通知：明早 9 点半季度复盘会，20 人，我讲 20 分钟，还要说清下季度要什么资源😮‍💨</p><p>我让 AI「写一份季度复盘 PPT 大纲」，30 秒给我 22 页：工作概述、关键成果、数据表现、问题不足、改进措施、下季度规划。</p><p>每页标题都很正确，正确到没信息量。我填了两小时交上去，领导只回一句：</p><p>「所以你要我批什么？」🙃</p><p>它默认给的是教科书目录，因为它见得最多的就是课件和述职模板。但汇报不是介绍信息，是推动一个决定。</p><p>后来换了顺序👇</p><p><strong>1️⃣ 先说清这场会要什么结果</strong></p><p>不给主题，给目标：「20 人 20 分钟，我要老板同意下季度加 1 个数据分析的人。他最关心什么、最可能反对什么，都告诉它。」</p><p><strong>2️⃣ 要三个叙事结构，不要一份目录</strong></p><p>结论先行 &#x2F; 问题-代价-方案 &#x2F; 时间线复盘。我选第二个：老板听到「加人」第一反应是拒绝，先摆缺人漏掉的三件事，让他自己得出结论。</p><p><strong>3️⃣ 一页一个动作，不是一页一个话题</strong></p><p>每页只让它给三行：要让人相信的一句话（20 字内）、一个数字、被追问时的一句回答。16 页删到 11 页。</p><p>删的标准：这页删了，听众还会不会做同一个决定。</p><p><img src="/images/xiaohongshu/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/ai-ppt-outline/xhs-ppt-steps.jpg" alt="四张写着步骤的便签"></p><p><strong>4️⃣ 让它当最不客气的听众</strong></p><p>「你是脾气不好的老板，本来就不想加人，列 10 个让我下不来台的问题。」它第一个就问：「目标只完成 72%，凭什么加人？」我做了一页附录，第二天真被问了。</p><p>⚠️ 五个坑</p><ul><li>爱写正确的废话：「持续优化」「赋能业务」，要求标题必须含数字或具体动作</li><li>按写文章的字数写每页，一页三百字，观众读字不听你讲</li><li>会编数据，「提升 30%」要它标来源，没来源就删</li><li>不认公司模板，字号层级乱，只让它出结构和文案</li><li>页数失控，说 15 页给 20 页，提示词里写死页数</li></ul><p>📊 憋目录 2 小时 → 25 分钟，返工 1 次 → 0 次，被问 3 个问题有 2 个预演过。</p><p>它负责结构和措辞，我负责这场会要什么结果。</p><p>它写页面，我定决定🙌</p><p>#AI工具 #PPT #职场干货 #效率工具 #汇报 #避坑 #AI提示词 #打工人</p>]]></content>
+    
+    
+    <categories>
+      
+      <category>小红书</category>
+      
+      <category>AI工具实操</category>
+      
+    </categories>
+    
+    
+    <tags>
+      
+      <tag>AI工具</tag>
+      
+      <tag>效率</tag>
+      
+      <tag>职场</tag>
+      
+      <tag>避坑</tag>
+      
+      <tag>PPT</tag>
+      
+    </tags>
+    
+  </entry>
+  
+  
+  
+  <entry>
+    <title>让 AI 做 PPT，先别让它写内容</title>
+    <link href="/2026/12/20/wechat/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/%E8%AE%A9%20AI%20%E5%81%9A%20PPT%EF%BC%8C%E5%85%88%E5%88%AB%E8%AE%A9%E5%AE%83%E5%86%99%E5%86%85%E5%AE%B9/"/>
+    <url>/2026/12/20/wechat/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/%E8%AE%A9%20AI%20%E5%81%9A%20PPT%EF%BC%8C%E5%85%88%E5%88%AB%E8%AE%A9%E5%AE%83%E5%86%99%E5%86%85%E5%AE%B9/</url>
+    
+    <content type="html"><![CDATA[<p>上周四下午四点，我收到一条通知：明天上午九点半，季度复盘会，二十个人，我讲二十分钟。</p><p>要讲清两件事：上季度做了什么，下季度要什么资源。</p><p>我打开空白 PPT，盯着目录页坐了十分钟，一个字没写。然后我想，这种事交给 AI 不就行了。</p><p><img src="/images/wechat/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/ai-ppt-outline/wechat-ppt-cover.jpg" alt="深夜书桌上正在编辑幻灯片的笔记本"></p><h2 id="第一次：我让它「写一份季度复盘-PPT-大纲」"><a href="#第一次：我让它「写一份季度复盘-PPT-大纲」" class="headerlink" title="第一次：我让它「写一份季度复盘 PPT 大纲」"></a>第一次：我让它「写一份季度复盘 PPT 大纲」</h2><p>三十秒，它给我二十二页。</p><p>工作概述、关键成果、数据表现、问题与不足、改进措施、下季度规划。每一页的标题都很正确，正确到没有任何信息量。</p><p>我照着填了两个小时，做完交上去。领导的回复只有一句：</p><p>「所以你要我批什么？」</p><p>那一刻我才明白问题在哪。我做的是「一份完整的汇报材料」，他要的是「一个可以当场拍板的决定」。</p><h2 id="它默认给你教科书目录，因为它见得最多的就是那种"><a href="#它默认给你教科书目录，因为它见得最多的就是那种" class="headerlink" title="它默认给你教科书目录，因为它见得最多的就是那种"></a>它默认给你教科书目录，因为它见得最多的就是那种</h2><p>AI 生成 PPT 大纲，几乎是条件反射式地给你「概述—成果—问题—规划」。这不是它偷懒，是它见过的绝大多数 PPT 就长这样：培训课件、述职模板、课程讲义。</p><p>这类结构的功能是「介绍信息」。但真实的汇报不是介绍信息，是推动一个决定：批预算、加人、砍需求、改排期。</p><p>目录对了，会还是开不下去，因为听众听完不知道自己要做什么。</p><p>所以顺序要换：不是「给我一份大纲」，而是「先说清这场会要什么结果」。</p><h2 id="第一步：先给它会议的目标，不给主题"><a href="#第一步：先给它会议的目标，不给主题" class="headerlink" title="第一步：先给它会议的目标，不给主题"></a>第一步：先给它会议的目标，不给主题</h2><p>这是整件事的转折点。我把原来那句「帮我写季度复盘 PPT 大纲」删掉，换成下面这段：</p><figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br></pre></td><td class="code"><pre><code class="hljs text">先不要写大纲，也不要给页数。<br><br>这场会：20 人，20 分钟，周五上午，季度复盘。<br>我要的结果：让老板同意下季度给我们组加 1 个数据分析的人。<br><br>听众最关心：这笔人力花出去能省多少事、什么时候见效。<br>他们最可能反对的点：上季度目标只完成 72%，凭什么还加人。<br><br>先回答我一个问题：<br>这 20 分钟应该按什么顺序讲，才能让他们点头？<br>给我 3 个不同的叙事结构，每个用一句话说明适用场景。<br></code></pre></td></tr></table></figure><p>注意三个信息：<strong>要什么结果、听众关心什么、他们为什么会反对</strong>。</p><p>第三点最容易被跳过，但它决定了整场会的成败。你不告诉它反对意见，它就会假设所有人都是来学习的。</p><h2 id="第二步：要三个叙事结构，不要一份目录"><a href="#第二步：要三个叙事结构，不要一份目录" class="headerlink" title="第二步：要三个叙事结构，不要一份目录"></a>第二步：要三个叙事结构，不要一份目录</h2><p>它给了三个，我摘一下：</p><table><thead><tr><th>结构</th><th>讲法</th><th>适合什么情况</th></tr></thead><tbody><tr><td>结论先行</td><td>第一页就说要人，后面三条理由</td><td>听众已经信任你，只差一个理由</td></tr><tr><td>问题—代价—方案</td><td>先摆上季度因为缺人漏掉的三件事，算清代价，再提方案</td><td>对方默认会拒绝，需要先建立必要性</td></tr><tr><td>时间线复盘</td><td>按季度节奏讲，最后落到需求</td><td>复盘会本身有固定流程要求</td></tr></tbody></table><p>我选了第二个。</p><p>理由很实际：老板听到「加人」的第一反应是拒绝。如果第一页就提要求，后面讲得再好，他心里已经在想怎么驳回了。先把代价摆出来——上季度因为没人手，漏掉的三次活动复盘、延迟的两份周报——他自己会得出「确实缺人」的结论，我再提方案，就变成了顺水推舟。</p><p>这一步的价值在于：<strong>它逼我在做 PPT 之前，先想清楚这场会的辩论结构。</strong></p><p><img src="/images/wechat/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/ai-ppt-outline/wechat-ppt-structure.jpg" alt="桌上三张写着不同结构的卡片"></p><h2 id="第三步：一页一个动作，不是一页一个话题"><a href="#第三步：一页一个动作，不是一页一个话题" class="headerlink" title="第三步：一页一个动作，不是一页一个话题"></a>第三步：一页一个动作，不是一页一个话题</h2><p>结构定了，我开始填内容。这里也换了问法。</p><p>原来我会说「帮我写这页的内容」。现在我说：</p><figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><code class="hljs text">按上面的结构，一页一页给我。每页只输出三行：<br><br>1. 这页要让人相信的一句话（不超过 20 字）<br>2. 支撑它的事实或数字（一个就够，没有就写「待补」）<br>3. 如果被追问，我需要准备的一句回答<br><br>不要写正文段落，不要形容词，不要「持续」「赋能」「闭环」这类词。<br></code></pre></td></tr></table></figure><p>它给了 16 页，每页只有一句主张。我删掉 5 页，留下 11 页。</p><p>删的标准很简单：这一页删掉，听众还会不会做出同一个决定。不会，留；会，删。</p><p>一页一句主张，最大的好处是我讲的时候不用念稿。看到标题就知道这页要干什么，剩下的靠嘴说。</p><h2 id="第四步：让它当最不客气的听众"><a href="#第四步：让它当最不客气的听众" class="headerlink" title="第四步：让它当最不客气的听众"></a>第四步：让它当最不客气的听众</h2><p>定稿前，我加了最后一段：</p><figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><code class="hljs text">现在你是我老板，脾气不好，时间很紧，而且你本来就不想加人。<br><br>基于这份 11 页的结构，列出 10 个最可能让我下不来台的问题，<br>按「最可能让会开不下去」排序。<br>每个问题配一句不超过 30 字的回答，答不上来的写「没准备」。<br></code></pre></td></tr></table></figure><p>它列的第一个问题是：「上季度目标完成 72%，凭什么还加人？」</p><p>这个问题我自己想过，但没准备答案。它给的思路是：把 72% 拆开——缺人的那部分业务完成度是 91%，拖后腿的是本来就不归我们管的两个项目。</p><p>我照这个思路做了一页备用页，没放进正式流程，放在附录。第二天会上，这个问题真的被问了，我翻到附录，两分钟讲完。</p><h2 id="五个坑"><a href="#五个坑" class="headerlink" title="五个坑"></a>五个坑</h2><p><strong>它爱写正确的废话标题。</strong> 「持续优化用户体验」「赋能业务增长」，这类标题它写得又快又顺。我的办法是硬性要求：标题里必须有一个数字或一个具体动作，否则重写。</p><p><strong>它按写文章的字数写每页。</strong> 一页给你三百字，观众在下面读字，就不听你讲了。把限制写死：每页不超过 3 行，每行不超过 20 字。</p><p><strong>它会编数据。</strong> 「效率提升 30%」「转化率提高 15%」，数字漂亮得不像真的，因为它确实是编的。要求它每个数字都标来源，没来源的写「待核实」，然后你自己去核。核不了的，删。</p><p><strong>它不懂你的模板。</strong> 你把公司母版给它，它也不用，字号层级照样乱。让它只负责结构和文案，排版自己套模板，十分钟能搞定的事别指望它。</p><p><strong>页数会失控。</strong> 你说 15 页，它给 20 页，因为「讲完整」比「讲克制」容易。在提示词里写死页数，并且让它自己指出哪几页可以删。</p><h2 id="时间账"><a href="#时间账" class="headerlink" title="时间账"></a>时间账</h2><ul><li>憋目录：2 小时 → 25 分钟定结构</li><li>返工：上一次被说「不知道要干嘛」，整版重做 → 这次一次过</li><li>现场：被追问 3 个问题，2 个在预演里出现过</li></ul><p>省下来的时间不算多，真正的差别在会开完那一刻：上次是「讲完了，但没结论」，这次是「散会前定了，下周给方案」。</p><h2 id="现在的位置"><a href="#现在的位置" class="headerlink" title="现在的位置"></a>现在的位置</h2><p>我对它的分工很清楚：<strong>它负责结构和措辞，我负责判断这场会要什么结果。</strong></p><p>它不知道你要谁点头、谁可能反对、点头之后会发生什么。这三件事说不清，它给你的永远是那份 22 页的教科书目录——完整、正确、没有用。</p><p>PPT 不是把信息放完，是让人做一个决定。想清楚要谁做什么决定，剩下的它确实能帮上大忙。</p><p>顺带一句：这个顺序也能用在周报、方案、邮件上。先写清「我要对方看完做什么」，再让它动笔，出来的东西会完全不一样。</p>]]></content>
+    
+    
+    <categories>
+      
+      <category>公众号</category>
+      
+      <category>AI工具实操</category>
+      
+    </categories>
+    
+    
+    <tags>
+      
+      <tag>AI工具</tag>
+      
+      <tag>工作流</tag>
+      
+      <tag>效率</tag>
+      
+      <tag>职场</tag>
+      
+      <tag>PPT</tag>
+      
+    </tags>
+    
+  </entry>
+  
+  
+  
+  <entry>
+    <title>等数据组 2 天，我用 AI 40 分钟查完了</title>
+    <link href="/2026/12/19/xiaohongshu/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/%E7%AD%89%E6%95%B0%E6%8D%AE%E7%BB%84%202%20%E5%A4%A9%EF%BC%8C%E6%88%91%E7%94%A8%20AI%2040%20%E5%88%86%E9%92%9F%E6%9F%A5%E5%AE%8C%E4%BA%86/"/>
+    <url>/2026/12/19/xiaohongshu/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/%E7%AD%89%E6%95%B0%E6%8D%AE%E7%BB%84%202%20%E5%A4%A9%EF%BC%8C%E6%88%91%E7%94%A8%20AI%2040%20%E5%88%86%E9%92%9F%E6%9F%A5%E5%AE%8C%E4%BA%86/</url>
+    
+    <content type="html"><![CDATA[<p><img src="/images/xiaohongshu/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/ai-sql-query/xhs-sql-cover.jpg" alt="深夜在笔记本前查数据的背影"></p><p>周一运营要「上周新增活跃用户 + 7 日复购率，按渠道拆」，数据组排期到周三下午😮‍💨 我有只读库权限，决定自己查。</p><p>把需求丢给 AI，20 秒给我 60 行 SQL，跑出 12,438，我直接发群里。</p><p>下午会上被连问三句：<br>「活跃是登录还是下单？」<br>「复购是同一商品还是任意两单？」<br>「新用户按注册还是按首单？」</p><p>三个答案，数字差近 3 倍。我的 SQL 语法一处没错，错的全是我没说清的定义🙃</p><p>后来换了顺序：先口径，后 SQL👇</p><p><strong>1️⃣ 只让它复述，不许写 SQL</strong></p><p>让它列「你必须知道但我还没说的业务定义」，最多 6 条，每条给两个可选口径。它列的 6 条里 4 条我答不上来，拿去问运营，15 分钟问清。</p><p><strong>2️⃣ 表结构 + 字段注释一起给</strong></p><p>只给需求它会编字段名。枚举值逐个确认：订单 status 0-4 分别是什么，channel&#x3D;9 是历史默认值。再加一句「没注释的字段先问我，别猜」。</p><p><strong>3️⃣ 要三版查询，不要一版</strong></p><p>宽口径 12,438 &#x2F; 窄口径 9,806 &#x2F; 上月对照 8,412。宽口径多 26%，不是用户变好，是定义变松。我报窄口径，因为它能和月报对上。</p><p><img src="/images/xiaohongshu/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/ai-sql-query/xhs-sql-steps.jpg" alt="便签上写的三个口径步骤"></p><p><strong>4️⃣ 先对总数，再拆维度</strong></p><p>拿总数和月报已有数字对账，差 5% 内再拆渠道。对不上先查定义，别查 SQL。</p><p>⚠️ 五个坑</p><ul><li>它会把 WHERE 里的条件挪进 JOIN 的 ON，语法更漂亮，过滤失效</li><li>日期默认按周一起算，你们按周日，一周差一天</li><li>count(*) 和 count(distinct user_id) 混用，能差一个量级</li><li>默认你是最新版 MySQL，5.7 跑不了窗口函数</li><li>不看索引，全表扫四分钟，DBA 直接找你</li></ul><p>📊 等排期 2 天 → 40 分钟，一次过会。</p><p>判断标准就一句：SQL 写错它会报错，口径错了它一声不吭，还给你两位小数。</p><p>它翻中文，我定定义🙌</p><p>#AI工具 #数据分析 #职场干货 #效率工具 #SQL #避坑 #AI提示词 #打工人</p>]]></content>
+    
+    
+    <categories>
+      
+      <category>小红书</category>
+      
+      <category>AI工具实操</category>
+      
+    </categories>
+    
+    
+    <tags>
+      
+      <tag>AI工具</tag>
+      
+      <tag>效率</tag>
+      
+      <tag>职场</tag>
+      
+      <tag>避坑</tag>
+      
+      <tag>数据分析</tag>
+      
+    </tags>
+    
+  </entry>
+  
+  
+  
+  <entry>
+    <title>让 AI 写 SQL 之前，先让它复述口径</title>
+    <link href="/2026/12/19/wechat/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/%E8%AE%A9%20AI%20%E5%86%99%20SQL%20%E4%B9%8B%E5%89%8D%EF%BC%8C%E5%85%88%E8%AE%A9%E5%AE%83%E5%A4%8D%E8%BF%B0%E5%8F%A3%E5%BE%84/"/>
+    <url>/2026/12/19/wechat/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/%E8%AE%A9%20AI%20%E5%86%99%20SQL%20%E4%B9%8B%E5%89%8D%EF%BC%8C%E5%85%88%E8%AE%A9%E5%AE%83%E5%A4%8D%E8%BF%B0%E5%8F%A3%E5%BE%84/</url>
+    
+    <content type="html"><![CDATA[<p>周一上午十点，运营在群里发了一条需求：上周新增活跃用户、7 日复购率，还要按渠道拆一下。数据组的回复很客气：排期到周三下午。</p><p>我有一张只读库的权限，还有一份三个月前离职同事留下的数据字典。字典里 <code>status</code> 字段的注释写着「状态」两个字。</p><p>这等于没写。</p><p>但我还是决定自己查。</p><p><img src="/images/wechat/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/ai-sql-query/wechat-sql-cover.jpg" alt="深夜书桌上亮着的笔记本屏幕"></p><h2 id="第一次：我把需求原样丢给了-AI"><a href="#第一次：我把需求原样丢给了-AI" class="headerlink" title="第一次：我把需求原样丢给了 AI"></a>第一次：我把需求原样丢给了 AI</h2><p>二十秒。它给我一段六十行的 SQL，分了 CTE，关键步骤还加了注释，比我平时写的整齐。</p><p>我改了个日期，跑出来 12,438。</p><p>我把数字发到群里，觉得自己省了两天。下午的会上，第一个问题就来了：</p><p>「你说的活跃，是登录过，还是下过单？」</p><p>第二个：「复购是同一件商品买了两次，还是任意下两单？」</p><p>第三个：「新用户是按注册时间算，还是按首次下单时间算？」</p><p>三个问题，三个答案，同一个需求能跑出差了近三倍的数字。</p><p>我那段 SQL 语法上没有一处错。错的是每一个我没说清楚、它也没有问我的定义。</p><h2 id="它写-SQL-的正确率很高，写口径的正确率接近零"><a href="#它写-SQL-的正确率很高，写口径的正确率接近零" class="headerlink" title="它写 SQL 的正确率很高，写口径的正确率接近零"></a>它写 SQL 的正确率很高，写口径的正确率接近零</h2><p>这是那天最值钱的一句话。</p><p>SQL 是有标准答案的东西：语法、函数、执行顺序，训练数据里有几百万条正确样例，它闭着眼都不会写错。但「活跃用户」在你们公司指什么，它不知道，也不可能知道。</p><p>它只会挑一个统计上最常见的解释，然后非常自信地写进 <code>WHERE</code> 里。</p><p>更麻烦的是，口径错了，SQL 不会报错。它会安安静静返回一个漂亮的数字，还带着两位小数，看起来比你自己算的还专业。</p><p>所以顺序得换。不是「给需求，拿 SQL」，而是「先让它复述口径，再让它写查询」。</p><h2 id="第一步：只让它复述，不许写-SQL"><a href="#第一步：只让它复述，不许写-SQL" class="headerlink" title="第一步：只让它复述，不许写 SQL"></a>第一步：只让它复述，不许写 SQL</h2><p>这段提示词是整个流程的关键，我现在固定这么开场：</p><figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br></pre></td><td class="code"><pre><code class="hljs text">先不要写 SQL，也不要给字段名。<br><br>用你自己的话复述一遍这个需求，然后列出三件事：<br><br>1. 你必须知道、但我还没告诉你的业务定义，最多 6 条。<br>   每条给出两个可选口径，并说明两者的数字会差在哪。<br>2. 这个需求大概会碰到哪几张表、用哪些字段，你为什么这么选。<br>3. 哪些地方你可能会猜错。<br><br>列完停下，等我确认口径，再写查询。<br></code></pre></td></tr></table></figure><p>它列出来的六条里，有四条我当场答不上来：</p><ul><li>「新增」按注册时间，还是按首次下单时间？</li><li>「活跃」按登录、按访问、还是按下单？</li><li>「复购率」的分母是上周新增的人，还是上周所有下单的人？</li><li>「渠道」是按注册渠道，还是按下单渠道？</li></ul><p>我拿着这四条去问运营，十五分钟问清楚。</p><p>这十五分钟，比我第一次返工花掉的两小时值钱得多。</p><p>这一步真正的作用不是让它别犯错，是<strong>它把我以为我清楚的地方，逼成了问题</strong>。</p><p><img src="/images/wechat/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/ai-sql-query/wechat-sql-checklist.jpg" alt="桌上摊开的便签和一支笔"></p><h2 id="第二步：把表结构和注释一起给它"><a href="#第二步：把表结构和注释一起给它" class="headerlink" title="第二步：把表结构和注释一起给它"></a>第二步：把表结构和注释一起给它</h2><p>只给需求不给表结构，它就会编字段名。编得很像真的，跑起来才知道不存在。</p><p>我把三张表的 <code>show create table</code> 结果和数据字典一起贴进去，专门把所有枚举字段单独拎出来。那份字典的注释指望不上，我改成逐个值确认：</p><figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><code class="hljs text">订单表 status：0 待支付 / 1 已支付 / 2 已发货 / 3 已完成 / 4 已退款<br>用户表 channel：1 应用商店 / 2 自然搜索 / 3 投放 / 9 未知（历史数据默认值）<br></code></pre></td></tr></table></figure><p>然后在提示词里补一句：</p><figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs text">凡是你需要用到、但我没给注释的字段，先列出来问我，不要自己猜。<br></code></pre></td></tr></table></figure><p>它列了五个。其中两个是历史遗留字段，我自己都不确定现在还有没有在写。这种字段一旦被写进 <code>JOIN</code>，数字就会莫名其妙地偏小。</p><h2 id="第三步：要三版查询，不要一版"><a href="#第三步：要三版查询，不要一版" class="headerlink" title="第三步：要三版查询，不要一版"></a>第三步：要三版查询，不要一版</h2><p>一版 SQL 只能证明「能跑」。三版才能看出「口径影响多大」。</p><figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><code class="hljs text">按三种口径各写一版，分开输出，不要用 UNION 合并：<br><br>- 宽口径：定义最宽松的写法<br>- 窄口径：和现有月报口径一致的写法<br>- 对照口径：上月同一份报表用的写法<br><br>每版输出四行：<br>口径名 / 关键过滤条件 / 这个口径会让数字变大还是变小 / 一句人话解释<br></code></pre></td></tr></table></figure><p>跑出来是这样：</p><table><thead><tr><th>口径</th><th>关键条件</th><th>新增活跃</th><th>7 日复购率</th></tr></thead><tbody><tr><td>宽</td><td>登录即活跃，任意二次下单算复购</td><td>12,438</td><td>21.4%</td></tr><tr><td>窄（采用）</td><td>有下单行为算活跃，同商品二次下单算复购</td><td>9,806</td><td>13.2%</td></tr><tr><td>对照（上月）</td><td>同上，统计区间为上月</td><td>8,412</td><td>12.8%</td></tr></tbody></table><p>宽口径比窄口径多出 26%，复购率高了 8 个百分点。不是用户突然变好了，是定义变松了。</p><p>最后我报的是窄口径。不是因为它数字好看，是因为它能和上月报表对上。对不上的数字，再大也不能上会。</p><h2 id="第四步：先对总数，再拆维度"><a href="#第四步：先对总数，再拆维度" class="headerlink" title="第四步：先对总数，再拆维度"></a>第四步：先对总数，再拆维度</h2><p>拆渠道之前，我先做了一件事：拿窄口径的总数，去和月报里已有的一个数字对账。</p><p>差 5% 以内，说明口径基本对上了，可以往下拆。差得多，先回头查定义，别急着查 SQL——十有八九不是 SQL 写错，是你俩说的不是一件事。</p><p>对账这一步很多人跳过。跳过的人，通常会在会上被问住。</p><h2 id="五个坑"><a href="#五个坑" class="headerlink" title="五个坑"></a>五个坑</h2><p><strong>它会把你的过滤条件「优化」掉。</strong> 比如你写在 <code>WHERE</code> 里的 <code>status = 1</code>，它可能挪进 <code>LEFT JOIN</code> 的 <code>ON</code> 里。语法更漂亮了，语义也变了：左表全量保留，你的过滤失效了。改完一定先看行数变化。</p><p><strong>日期边界它默认按自然周。</strong> 你们报表按周日起算，它按周一起算，一周的数据能差出一整天的量。用 <code>&gt;= &#39;2026-12-08&#39; AND &lt; &#39;2026-12-15&#39;</code>，别用 <code>between</code>——后者碰上带时分秒的字段，会漏掉最后一天。</p><p><strong>去重它经常混着用。</strong> <code>count(*)</code> 和 <code>count(distinct user_id)</code> 在一张带 <code>JOIN</code> 的表上能差一个量级。让它明确写出来：这个指标是按人算，还是按单算。</p><p><strong>它会默认你的数据库是最新版。</strong> 我这边是 MySQL 5.7，它给了个窗口函数写法，跑起来直接报错。现在我在提示词第一行就写库类型和版本号。</p><p><strong>它不看你的权限和索引。</strong> 有一次它给的查询扫了全表，在只读库上跑了四分钟，被 DBA 找上门。现在先 <code>limit 100</code> 看结构，再跑全量；涉及大表，先看执行计划。</p><h2 id="时间账"><a href="#时间账" class="headerlink" title="时间账"></a>时间账</h2><ul><li>等数据组排期：2 天 → 自己查 40 分钟（含问口径的 15 分钟）</li><li>返工：第一次口径错，会上被打回 → 这次一次过</li><li>额外成本：多花 15 分钟问定义，少花 2 小时重查</li></ul><p>真正省下来的不是写 SQL 的时间。写 SQL 本来就不难，难的是开会时被问「这个数怎么算的」，你能不能一句话答上来。</p><h2 id="现在的位置"><a href="#现在的位置" class="headerlink" title="现在的位置"></a>现在的位置</h2><p>我对它的定位很清楚：<strong>它负责把中文翻译成 SQL，我负责把业务翻译成定义。</strong></p><p>SQL 写错了，数据库会报错，会甩给你一行红色的提示。口径错了，它什么都不说，还会贴心地给你两位小数。</p><p>会报错的错，可以交给它。不会报错的错，得自己签字。</p><p>顺带一句：这个顺序不止用于 SQL。Excel 公式、埋点需求、报表需求，甚至让它帮你算提成，都一样——先说清「这个词你们怎么定义」，再让它动手。定义没对齐，工具越好，错得越整齐。</p>]]></content>
+    
+    
+    <categories>
+      
+      <category>公众号</category>
+      
+      <category>AI工具实操</category>
+      
+    </categories>
+    
+    
+    <tags>
+      
+      <tag>AI工具</tag>
+      
+      <tag>工作流</tag>
+      
+      <tag>效率</tag>
+      
+      <tag>职场</tag>
+      
+      <tag>数据分析</tag>
+      
+    </tags>
+    
+  </entry>
+  
+  
+  
+  <entry>
     <title>线上报错别急着让 AI 改代码，先让它列假设</title>
     <link href="/2026/12/18/wechat/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/%E7%BA%BF%E4%B8%8A%E6%8A%A5%E9%94%99%E5%88%AB%E6%80%A5%E7%9D%80%E8%AE%A9AI%E6%94%B9%E4%BB%A3%E7%A0%81%EF%BC%8C%E5%85%88%E8%AE%A9%E5%AE%83%E5%88%97%E5%81%87%E8%AE%BE/"/>
     <url>/2026/12/18/wechat/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/%E7%BA%BF%E4%B8%8A%E6%8A%A5%E9%94%99%E5%88%AB%E6%80%A5%E7%9D%80%E8%AE%A9AI%E6%94%B9%E4%BB%A3%E7%A0%81%EF%BC%8C%E5%85%88%E8%AE%A9%E5%AE%83%E5%88%97%E5%81%87%E8%AE%BE/</url>
