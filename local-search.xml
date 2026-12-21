@@ -4,6 +4,76 @@
   
   
   <entry>
+    <title>别让 AI 帮你改简历，先让它筛掉你</title>
+    <link href="/2026/12/21/wechat/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/%E5%88%AB%E8%AE%A9%20AI%20%E5%B8%AE%E4%BD%A0%E6%94%B9%E7%AE%80%E5%8E%86%EF%BC%8C%E5%85%88%E8%AE%A9%E5%AE%83%E7%AD%9B%E6%8E%89%E4%BD%A0/"/>
+    <url>/2026/12/21/wechat/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/%E5%88%AB%E8%AE%A9%20AI%20%E5%B8%AE%E4%BD%A0%E6%94%B9%E7%AE%80%E5%8E%86%EF%BC%8C%E5%85%88%E8%AE%A9%E5%AE%83%E7%AD%9B%E6%8E%89%E4%BD%A0/</url>
+    
+    <content type="html"><![CDATA[<p>三月的时候，我帮一个朋友看简历。他投了 30 份，两个回复，一个面试，挂了。</p><p>他把简历发给我，说：「你帮我用 AI 润色一下吧，我这写得太平了。」</p><p>我照做了。 AI 很争气，「负责社群运营」变成「主导社群运营体系从 0 到 1 搭建」，「参与活动策划」变成「统筹跨部门活动落地」。词都亮了，读起来很有分量。</p><p>他按这个版本又投了 20 份。</p><p>回复数：零。</p><p><img src="/images/wechat/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/ai-resume-screen/wechat-resume-cover.jpg" alt="深夜书桌上正在修改的简历与高亮的屏幕"></p><h2 id="第一次：我们把它当化妆师用了"><a href="#第一次：我们把它当化妆师用了" class="headerlink" title="第一次：我们把它当化妆师用了"></a>第一次：我们把它当化妆师用了</h2><p>「润色」这个动作，本质是让文字更顺、更有气势。它骗得过人的眼睛，骗不过筛选。</p><p>真实流程是这样的：一个岗位挂出去，HR 一天要看上百份。第一轮不是读，是扫——按 JD 上的关键词往下对，学历、年限、行业、技能词，六到十秒一份。对不上就过。</p><p>你的简历写得再漂亮，前三分之一是「本人性格开朗、抗压能力强、有较强的学习能力」，他扫完这十秒，什么也没看到，就滑到下一份了。</p><p>所以问题不在措辞，在<strong>信息的位置和密度</strong>。AI 把词改好了，位置没动，密度没变。</p><h2 id="换个用法：让它当筛子，不是当化妆师"><a href="#换个用法：让它当筛子，不是当化妆师" class="headerlink" title="换个用法：让它当筛子，不是当化妆师"></a>换个用法：让它当筛子，不是当化妆师</h2><p>我把思路倒过来。既然 HR 是拿 JD 当尺子打勾，那就让 AI 拿同一把尺子量我。</p><p>提示词是这样的：</p><figure class="highlight markdown"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br></pre></td><td class="code"><pre><code class="hljs markdown">你是这个岗位的招聘负责人，每天看 80 份简历，平均 8 秒一份。<br><br>岗位 JD 贴在下面。简历也贴在下面。<br><br>只做一件事：逐条对照 JD 的要求，输出三列：<br><br><span class="hljs-bullet">1.</span> JD 的要求（原文摘一句）<br><span class="hljs-bullet">2.</span> 我简历里对应哪一句（没有就写「未体现」）<br><span class="hljs-bullet">3.</span> 如果这条没体现，你会不会因此跳过这份简历（会 / 不会）<br><br>不要评价我的文笔，不要建议我「突出亮点」。<br>最后单独给我一句话：如果你只能记住这份简历的一件事，是哪件？<br></code></pre></td></tr></table></figure><p>它列了 12 条要求。</p><p>匹配上的 5 条：学历、年限、行业、一个工具、一段项目。<br>未体现的 7 条：带团队、跨部门协作、数据看板、投放预算、从 0 到 1、复盘机制、英文文档。</p><p>最后那句总结更扎心：</p><blockquote><p>「如果你只能记住一件事，是『做过社群』。但这个岗位要的是『带过 3 人以上小组、管过投放预算』，这两条我在简历里没找到。」</p></blockquote><p>那一刻我才明白，他投的 30 份里，至少有一半岗位，他根本不是「不够好」，是「没写出来」。</p><p><img src="/images/wechat/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/ai-resume-screen/wechat-resume-match.jpg" alt="并排摆开的岗位描述与简历，荧光笔标出不对应的条目"></p><h2 id="第二步：把结果挪到最前面"><a href="#第二步：把结果挪到最前面" class="headerlink" title="第二步：把结果挪到最前面"></a>第二步：把结果挪到最前面</h2><p>知道缺什么之后，改起来就很具体了。我让他把每段经历压成一句话：</p><p><strong>动作 + 对象 + 数字 + 结果</strong></p><p>改之前：</p><blockquote><p>负责公司社群日常运营，维护用户关系，策划线上线下活动，提升用户活跃度和品牌影响力。</p></blockquote><p>改之后：</p><blockquote><p>接手 3 个微信群共 1200 人，把周活跃从 18% 做到 41%（8 周），靠的是每周两次固定话题 + 每月一场线下小聚。</p></blockquote><p>同一件事，前者读完不知道他干得怎么样，后者读完知道「这人能把活跃度做起来」。</p><p>我给他的规则有三条：</p><ol><li><strong>每段经历第一行必须是数字</strong>，没有数字就往前找：多少人、多少钱、多长时间、多少条、提升了几个点。</li><li><strong>删掉「负责」「参与」「协助」</strong>，换成具体动作：接手、搭了、砍掉、跑通、压到。</li><li><strong>一行不超过 30 字</strong>，一眼扫完，不用换行读。</li></ol><p>改完他发我看，简历从两页变成一页半，留白多了，信息反而更密。</p><h2 id="第三步：让它打电话筛你"><a href="#第三步：让它打电话筛你" class="headerlink" title="第三步：让它打电话筛你"></a>第三步：让它打电话筛你</h2><p>简历过了只是第一关。他上次挂在电话初筛，聊了七分钟，对方说「我们再看看」。</p><p>我让 AI 直接演这七分钟：</p><figure class="highlight markdown"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><code class="hljs markdown">现在你是我投的这家公司的 HR，正在给我打初筛电话。<br><br>规则：<br><span class="hljs-bullet">1.</span> 一次只问一个问题，等我回答完再问下一个。<br><span class="hljs-bullet">2.</span> 总共 8 个问题，从最常规的开始，逐渐变难。<br><span class="hljs-bullet">3.</span> 每个问题问完，如果我答得含糊，你要追问一次，追问我「具体是哪个项目、数字是多少」。<br><span class="hljs-bullet">4.</span> 全程不要鼓励我，也不要帮我圆场。<br><br>第一个问题开始。<br></code></pre></td></tr></table></figure><p>它问的第一个问题是：「你现在还在职吗？如果在职，为什么想看机会？」</p><p>他答：「嗯……就是想换个环境，看看更大的平台。」</p><p>AI 追问：「你说的『更大的平台』具体指什么？是业务规模、团队人数，还是你能负责的范围？你现在的范围是多少？」</p><p>他卡住了。这段话他从来没想过。</p><p>八轮问下来，有三处卡壳：为什么离开、你负责的项目里哪部分是你做的、你期望薪资的依据。这三处后来我们一起写了逐字稿——不是背话术，是把事实理清楚：上一家公司业务线收缩，他所在的三人小组被并到一个不相关的部门，这是他离开的真实原因，说出来一点也不丢人。</p><p><strong>AI 在这里的价值不是给你标准答案，是提前把你答不上来的地方找出来。</strong></p><h2 id="第四步：准备一个-30-秒的版本"><a href="#第四步：准备一个-30-秒的版本" class="headerlink" title="第四步：准备一个 30 秒的版本"></a>第四步：准备一个 30 秒的版本</h2><p>电话最后，HR 常会说一句「你简单介绍一下自己」。这句话只有 30 秒的空间。</p><p>我让他准备三句话：</p><ol><li>我是谁 + 干了几年 + 做什么方向（一句）</li><li>一个最能证明能力的数字（一句）</li><li>为什么是这家公司这个岗位（一句）</li></ol><p>他最后的版本：</p><blockquote><p>我做社群运营四年，主要做 B 端用户的活跃和留存。<br>最近一段把 3 个群的周活跃从 18% 做到 41%，也是我做得最扎实的一件事。<br>看你们这个岗位要带小组做投放，我之前管过 20 万的月度预算，想把这个能力用起来。</p></blockquote><p>三句，40 秒，没有一句形容词。</p><h2 id="五个坑"><a href="#五个坑" class="headerlink" title="五个坑"></a>五个坑</h2><p><strong>它会替你吹。</strong>  「精通」「主导」「从 0 到 1」这些词它用得毫不犹豫，因为它不知道你面试时会被追问。凡是它加上去的强词，你都要能接住三个追问，接不住就删。</p><p><strong>它会编数字。</strong>  「效率提升 30%」「转化率提高 15%」，看着很专业，全是它编的。所有数字必须你自己填，填不出来就换成过程描述，别留空让它猜。</p><p><strong>它爱写行业黑话。</strong>  「赋能」「闭环」「抓手」「颗粒度」，一堆词堆在一起显得很懂，HR 一眼就知道是 AI 写的，反而减分。</p><p><strong>一份简历投所有岗位。</strong>  同一个岗位的 JD 关键词不一样，你的简历就得跟着调顺序。但只能调顺序和措辞，不能加没有的经历——这是底线。</p><p><strong>它写的句子长得都一样。</strong>  连续五条「通过……实现了……」，读起来像模板。改完自己念一遍，念着别扭的地方就是 AI 味重的地方。</p><h2 id="时间账"><a href="#时间账" class="headerlink" title="时间账"></a>时间账</h2><ul><li>第一次润色：来回三轮，两小时，回复数零</li><li>按 JD 逐条对照 + 改写：40 分钟</li><li>电话初筛预演 8 轮：25 分钟</li><li>结果：投 12 份，5 个回复，3 个面试，最后拿了一个 offer</li></ul><p>省下的时间其实不多，真正变的是投递的命中率——从「30 份换 2 个回复」，变成「12 份换 5 个回复」。</p><h2 id="现在的位置"><a href="#现在的位置" class="headerlink" title="现在的位置"></a>现在的位置</h2><p>我现在对这件事的分工很清楚：<strong>AI 负责当尺子和当对手，我负责提供事实。</strong></p><p>它不知道你真实做过什么、数字是多少、为什么离开上一家公司。这三件事含糊，它写得越漂亮，你在面试里摔得越重。</p><p>简历不是自我介绍，是一份「我能干这份活」的证据清单。AI 很擅长把话说漂亮，但不该由它决定你说什么。</p><p>顺带一句：这套「先让它按标准筛你」的思路，也能用在投标文件、方案评审、述职材料上。凡是有人要按清单打勾的场合，先让 AI 打一遍，比让它帮你美化有用得多。</p>]]></content>
+    
+    
+    <categories>
+      
+      <category>公众号</category>
+      
+      <category>AI工具实操</category>
+      
+    </categories>
+    
+    
+    <tags>
+      
+      <tag>AI工具</tag>
+      
+      <tag>效率</tag>
+      
+      <tag>职场</tag>
+      
+      <tag>简历</tag>
+      
+      <tag>求职</tag>
+      
+    </tags>
+    
+  </entry>
+  
+  
+  
+  <entry>
+    <title>简历投 30 份没回音，我让 AI 当 HR 筛了一遍</title>
+    <link href="/2026/12/21/xiaohongshu/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/%E7%AE%80%E5%8E%86%E6%8A%95%2030%20%E4%BB%BD%E6%B2%A1%E5%9B%9E%E9%9F%B3%EF%BC%8C%E6%88%91%E8%AE%A9%20AI%20%E5%BD%93%20HR%20%E7%AD%9B%E4%BA%86%E4%B8%80%E9%81%8D/"/>
+    <url>/2026/12/21/xiaohongshu/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/%E7%AE%80%E5%8E%86%E6%8A%95%2030%20%E4%BB%BD%E6%B2%A1%E5%9B%9E%E9%9F%B3%EF%BC%8C%E6%88%91%E8%AE%A9%20AI%20%E5%BD%93%20HR%20%E7%AD%9B%E4%BA%86%E4%B8%80%E9%81%8D/</url>
+    
+    <content type="html"><![CDATA[<p><img src="/images/xiaohongshu/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/ai-resume-screen/xhs-resume-cover.jpg" alt="深夜在笔记本前修改简历"></p><p>朋友投了 30 份简历，2 个回复，1 个面试，还挂了。</p><p>他找我说：帮我用 AI 润色一下，我这写得太平了。</p><p>我照做。「负责社群运营」→「主导社群运营体系 0 到 1 搭建」，「参与策划」→「统筹跨部门活动落地」。词全亮了✨</p><p>他又投了 20 份。</p><p>回复数：0 😮‍💨</p><p><strong>问题不在措辞，在用错了方向。</strong></p><p>润色是让文字更漂亮，但 HR 筛简历不读，是扫——按 JD 关键词对，6 到 10 秒一份。你前三分之一是「性格开朗、抗压能力强」，他扫完什么也没看到，就滑走了。</p><p>后来我把思路倒过来👇</p><p><strong>1️⃣ 让它当筛子，不当化妆师</strong></p><p>把 JD 和简历一起贴给它，要求三列：JD 的要求 &#x2F; 简历里对应哪句 &#x2F; 没体现会不会被跳过。</p><p>结果 12 条要求，匹配 5 条。它说：我只能记住「做过社群」，但这个岗位要「带过 3 人小组、管过投放预算」，简历里没找到。</p><p><strong>2️⃣ 把结果挪到最前面</strong></p><p>每段经历压成一句：动作 + 对象 + 数字 + 结果。</p><p>❌ 负责社群日常运营，维护用户关系，策划活动，提升活跃度<br>✅ 接手 3 个群 1200 人，周活跃 18% → 41%（8 周），靠每周两次话题 + 每月一场线下</p><p>同一个人干的事，后者读完就知道他行不行。三条规则：第一行必须有数字、删掉「负责&#x2F;参与&#x2F;协助」、一行不超过 30 字。</p><p><img src="/images/xiaohongshu/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/ai-resume-screen/xhs-resume-steps.jpg" alt="四张写着步骤的便签"></p><p><strong>3️⃣ 让它打电话筛你</strong></p><p>「你是我投的公司的 HR，正在打初筛电话，一次只问一个问题，共 8 个，我答得含糊就追问具体项目和数字，别帮我圆场。」</p><p>第一个问题「为什么想看机会」，他答「想看看更大的平台」，被追问「具体指什么、你现在范围多少」，直接卡住😵</p><p>8 轮问出 3 处卡壳，都补了逐字稿。不是背话术，是把事实理清楚。</p><p><strong>4️⃣ 准备 30 秒版本</strong></p><p>我是谁 + 一个最能打的数字 + 为什么是这个岗位。三句话，40 秒，零形容词。</p><p>⚠️ 五个坑</p><ul><li>它会替你吹：「精通」「主导」这些词加上去，面试你要能接住三个追问</li><li>它会编数字：「提升 30%」全是假的，数字必须自己填</li><li>爱堆黑话：赋能、闭环、抓手，HR 一眼看出是 AI 写的</li><li>一份简历投所有岗：只能调顺序和措辞，不能加没做过的事</li><li>句式雷同：连着五条「通过…实现…」，念一遍就知道哪里假</li></ul><p>📊 润色 3 轮 2 小时 → 回复 0；按 JD 改 40 分钟 → 投 12 份，5 个回复，3 个面试，1 个 offer。</p><p>它当尺子，我提供事实。</p><p>它改措辞，我定说什么🙌</p><p>#AI工具 #简历 #求职 #面试技巧 #找工作 #避坑 #AI提示词 #职场干货</p>]]></content>
+    
+    
+    <categories>
+      
+      <category>小红书</category>
+      
+      <category>AI工具实操</category>
+      
+    </categories>
+    
+    
+    <tags>
+      
+      <tag>面试</tag>
+      
+      <tag>AI工具</tag>
+      
+      <tag>避坑</tag>
+      
+      <tag>简历</tag>
+      
+      <tag>求职</tag>
+      
+    </tags>
+    
+  </entry>
+  
+  
+  
+  <entry>
     <title>做 PPT 憋两小时，现在 30 分钟交稿</title>
     <link href="/2026/12/20/xiaohongshu/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/%E5%81%9A%20PPT%20%E6%86%8B%E4%B8%A4%E5%B0%8F%E6%97%B6%EF%BC%8C%E7%8E%B0%E5%9C%A8%2030%20%E5%88%86%E9%92%9F%E4%BA%A4%E7%A8%BF/"/>
     <url>/2026/12/20/xiaohongshu/AI%E5%B7%A5%E5%85%B7%E5%AE%9E%E6%93%8D/%E5%81%9A%20PPT%20%E6%86%8B%E4%B8%A4%E5%B0%8F%E6%97%B6%EF%BC%8C%E7%8E%B0%E5%9C%A8%2030%20%E5%88%86%E9%92%9F%E4%BA%A4%E7%A8%BF/</url>
